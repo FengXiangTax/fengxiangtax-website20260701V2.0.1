@@ -681,7 +681,7 @@ ul, ol { list-style: none; }
 
 .footer-brand .logo {
   color: #FFFFFF;
-  margin-bottom: 16px;
+  margin-bottom: 0;
 }
 
 .footer-brand p {
@@ -1091,15 +1091,25 @@ ul, ol { list-style: none; }
 }
 
 /* --- 页脚小蜜蜂 --- */
-.footer-mascot {
+/* 页脚品牌头部：logo 与 IP 形象并排齐平 */
+.footer-brand-head {
   display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: -4px 0 18px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
 }
+.footer-brand-head .logo { flex: none; }
+.footer-mascot {
+  flex: 0 1 237px;
+  min-width: 0;
+}
+.footer-mascot picture { display: block; }
 .footer-mascot img {
-  width: 88px;
+  width: 100%;
+  max-width: 237px;
   height: auto;
+  display: block;
   filter: drop-shadow(0 4px 10px rgba(0,0,0,0.25));
 }
 
@@ -1110,5 +1120,5 @@ ul, ol { list-style: none; }
 @media (max-width: 768px) {
   .hero-mascot { max-width: 310px; }
   .hero-mascot .mascot-img { max-width: 290px; }
-    .footer-mascot img { width: 72px; }
+    .footer-mascot img { max-width: 170px; }
 }
