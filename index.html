@@ -31,7 +31,7 @@
     "logo": "https://www.fengxiangld.cn/images/logo.png",
     "image": "https://www.fengxiangld.cn/images/logo.png",
     "telephone": "+86-152-1760-9018",
-    "email": "service@fengxiangld.cn",
+    "email": "market@fengxiangtax.com",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "CN",
@@ -117,6 +117,7 @@
         <a href="cases.html">客户案例</a>
         <a href="news.html">行业动态</a>
         <a href="faq.html" style="color:var(--primary);font-weight:600;">常见问题</a>
+        <a href="tax-calculator.html">税费测算</a>
         <a href="pricing.html">收费标准</a>
         <a href="contact.html">联系我们</a>
       </nav>
@@ -152,6 +153,7 @@
     <a href="cases.html">客户案例</a>
     <a href="news.html">行业动态</a>
     <a href="faq.html" style="color:var(--primary);">常见问题</a>
+    <a href="tax-calculator.html">税费测算</a>
     <a href="pricing.html">收费标准</a>
     <a href="contact.html">联系我们</a>
     <div class="mobile-cta">
@@ -189,30 +191,35 @@
         </div>
       </div>
       <div class="hero-visual">
-        <div class="hex-grid">
+        <!-- 蜂享IP主视觉：蜜蜂黄配色 -->
+        <div class="hero-mascot">
+          <picture><source srcset="images/bee-mascot.webp" type="image/webp"><img src="images/bee-mascot.png" alt="蜂享 - 烽享财税首席蜜蜂官，你的财税守护者" class="mascot-img" fetchpriority="high"></picture>
+          <div class="mascot-badge">🐝 蜂享 · 你的财税守护者</div>
+        </div>
+        <div class="hex-grid" aria-hidden="true" style="display:none;">
           <!-- Decorative Hexagon Pattern -->
           <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
             <!-- Central hex -->
-            <path d="M200 80L280 126V218L200 264L120 218V126L200 80Z" fill="#FF8C00" opacity="0.12"/>
-            <path d="M200 80L280 126V218L200 264L120 218V126L200 80Z" stroke="#FF8C00" stroke-width="1.5"/>
+            <path d="M200 80L280 126V218L200 264L120 218V126L200 80Z" fill="#FAB000" opacity="0.12"/>
+            <path d="M200 80L280 126V218L200 264L120 218V126L200 80Z" stroke="#FAB000" stroke-width="1.5"/>
             <!-- Top hex -->
-            <path d="M200 10L260 44V112L200 146L140 112V44L200 10Z" fill="#FF8C00" opacity="0.06" stroke="#FF8C00" stroke-width="1"/>
+            <path d="M200 10L260 44V112L200 146L140 112V44L200 10Z" fill="#FAB000" opacity="0.06" stroke="#FAB000" stroke-width="1"/>
             <!-- Right hex -->
-            <path d="M310 160L370 194V262L310 296L250 262V194L310 160Z" fill="#FF8C00" opacity="0.06" stroke="#FF8C00" stroke-width="1"/>
+            <path d="M310 160L370 194V262L310 296L250 262V194L310 160Z" fill="#FAB000" opacity="0.06" stroke="#FAB000" stroke-width="1"/>
             <!-- Left hex -->
-            <path d="M90 160L150 194V262L90 296L30 262V194L90 160Z" fill="#FF8C00" opacity="0.06" stroke="#FF8C00" stroke-width="1"/>
+            <path d="M90 160L150 194V262L90 296L30 262V194L90 160Z" fill="#FAB000" opacity="0.06" stroke="#FAB000" stroke-width="1"/>
             <!-- Bottom left -->
-            <path d="M140 260L200 294V362L140 396L80 362V294L140 260Z" fill="#FF8C00" opacity="0.04" stroke="#FF8C00" stroke-width="1"/>
+            <path d="M140 260L200 294V362L140 396L80 362V294L140 260Z" fill="#FAB000" opacity="0.04" stroke="#FAB000" stroke-width="1"/>
             <!-- Bottom right -->
-            <path d="M260 260L320 294V362L260 396L200 362V294L260 260Z" fill="#FF8C00" opacity="0.04" stroke="#FF8C00" stroke-width="1"/>
+            <path d="M260 260L320 294V362L260 396L200 362V294L260 260Z" fill="#FAB000" opacity="0.04" stroke="#FAB000" stroke-width="1"/>
             <!-- Bee icon in center -->
-            <circle cx="200" cy="172" r="22" fill="#FF8C00"/>
+            <circle cx="200" cy="172" r="22" fill="#FAB000"/>
             <line x1="184" y1="165" x2="216" y2="165" stroke="white" stroke-width="1.5"/>
             <line x1="184" y1="172" x2="216" y2="172" stroke="white" stroke-width="1.5"/>
             <line x1="184" y1="179" x2="216" y2="179" stroke="white" stroke-width="1.5"/>
-            <path d="M194 150C194 150 196 142 200 142C204 142 206 150 206 150" stroke="#FF8C00" stroke-width="1.5"/>
-            <circle cx="197" cy="142" r="1.5" fill="#FF8C00"/>
-            <circle cx="203" cy="142" r="1.5" fill="#FF8C00"/>
+            <path d="M194 150C194 150 196 142 200 142C204 142 206 150 206 150" stroke="#FAB000" stroke-width="1.5"/>
+            <circle cx="197" cy="142" r="1.5" fill="#FAB000"/>
+            <circle cx="203" cy="142" r="1.5" fill="#FAB000"/>
             <!-- Wing -->
             <ellipse cx="182" cy="158" rx="8" ry="12" fill="white" opacity="0.3" transform="rotate(-20 182 158)"/>
             <ellipse cx="218" cy="158" rx="8" ry="12" fill="white" opacity="0.3" transform="rotate(20 218 158)"/>
@@ -474,6 +481,10 @@
           <a href="/" class="logo">
             <img src="images/logo.png" alt="烽享财税" style="height:48px;vertical-align:middle;">
           </a>
+          <div class="footer-mascot">
+            <picture><source srcset="images/bee-mascot-sm.webp" type="image/webp"><img src="images/bee-mascot-sm.png" alt="蜂享IP形象" loading="lazy"></picture>
+            <span>蜂享 · 财税守护者</span>
+          </div>
           <p>广东烽享联动信息科技有限公司<br>广州烽享云科技信息有限公司<br>广州烽享企业服务有限公司<br>专注企业全生命周期一站式财税综合服务<br>秉承"分享、专注、审慎"的企业价值观</p>
           <div class="footer-social">
             <a href="#" class="social-link" aria-label="微信" title="微信">
