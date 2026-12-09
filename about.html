@@ -23,11 +23,23 @@
     .about-text h2 .highlight { color: var(--primary); }
     .about-text p { font-size: 15px; color: var(--text-secondary); line-height: 1.9; margin-bottom: 16px; }
     .about-visual { position: relative; }
-    .about-hex-wrap {
-      width: 100%; max-width: 420px; margin: 0 auto; aspect-ratio: 1;
+    .about-mascot-wrap {
+      position: relative;
+      width: 100%; max-width: 440px; margin: 0 auto;
       display: flex; align-items: center; justify-content: center;
     }
-    .about-hex-wrap svg { width: 100%; height: 100%; }
+    .about-mascot-wrap::before {
+      content: ''; position: absolute; top: 12%; left: 50%;
+      transform: translateX(-50%); width: 84%; aspect-ratio: 1;
+      background: radial-gradient(circle, rgba(250,176,0,0.14) 0%, rgba(255,213,69,0.05) 45%, transparent 70%);
+      border-radius: 50%; z-index: -1;
+    }
+    .about-mascot-wrap img {
+      width: 100%; height: auto; display: block;
+      filter: drop-shadow(0 18px 32px rgba(224,180,0,0.22));
+      animation: about-float 4s ease-in-out infinite;
+    }
+    @keyframes about-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
     .values-section { padding: 80px 0; background: var(--bg-light); }
     .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
     .value-card {
@@ -158,19 +170,8 @@
           <a href="contact.html" class="btn-primary" style="margin-top:16px;">联系我们</a>
         </div>
         <div class="about-visual fade-up">
-          <div class="about-hex-wrap">
-            <svg viewBox="0 0 400 400" fill="none">
-              <path d="M200 60L320 130V270L200 340L80 270V130L200 60Z" fill="#FAB000" opacity="0.06" stroke="#FAB000" stroke-width="2"/>
-              <path d="M200 100L280 146V238L200 284L120 238V146L200 100Z" fill="#FAB000" opacity="0.08" stroke="#FAB000" stroke-width="1.5"/>
-              <path d="M200 140L240 164V212L200 236L160 212V164L200 140Z" fill="#FAB000" opacity="0.12" stroke="#FAB000" stroke-width="1"/>
-              <circle cx="200" cy="188" r="20" fill="#FAB000"/>
-              <line x1="186" y1="183" x2="214" y2="183" stroke="white" stroke-width="1.5"/>
-              <line x1="186" y1="188" x2="214" y2="188" stroke="white" stroke-width="1.5"/>
-              <line x1="186" y1="193" x2="214" y2="193" stroke="white" stroke-width="1.5"/>
-              <ellipse cx="186" cy="176" rx="6" ry="10" fill="white" opacity="0.25" transform="rotate(-15 186 176)"/>
-              <ellipse cx="214" cy="176" rx="6" ry="10" fill="white" opacity="0.25" transform="rotate(15 214 176)"/>
-              <path d="M196 168C196 168 198 160 200 160C202 160 204 168 204 168" stroke="#FAB000" stroke-width="1.5"/>
-            </svg>
+          <div class="about-mascot-wrap">
+            <picture><source srcset="images/bee-mascot-about.webp" type="image/webp"><img src="images/bee-mascot-about.png" alt="烽享财税企业IP形象" loading="lazy"></picture>
           </div>
         </div>
       </div>
@@ -261,7 +262,6 @@
           </a>
           <div class="footer-mascot">
             <picture><source srcset="images/bee-mascot-sm.webp" type="image/webp"><img src="images/bee-mascot-sm.png" alt="烽享IP形象" loading="lazy"></picture>
-            <span>烽享 · 财税守护者</span>
           </div>
           <p>广东烽享联动信息科技有限公司<br>广州烽享云科技信息有限公司<br>广州烽享企业服务有限公司<br>一站式企业全生命周期财税服务平台<br>秉承"分享、专注、审慎"的企业价值观</p>
           <div class="footer-social">
