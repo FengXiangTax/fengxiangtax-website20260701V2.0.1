@@ -1091,10 +1091,10 @@ ul, ol { list-style: none; }
 }
 
 /* --- 页脚小蜜蜂 --- */
-/* 页脚品牌头部：logo 与 IP 形象并排齐平 */
+/* 页脚品牌头部：logo 与 IP 形象垂直居中对齐 */
 .footer-brand-head {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 18px;
