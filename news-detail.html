@@ -76,6 +76,12 @@
     .article-cta h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
     .article-cta p { font-size: 14px; color: var(--text-secondary); margin-bottom: 16px; }
 
+    .article-faq { margin-top: 40px; padding-top: 8px; }
+    .article-faq h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; }
+    .article-faq .faq-item { padding: 16px 20px; margin-bottom: 12px; background: var(--primary-bg); border-radius: var(--radius-sm); }
+    .article-faq .faq-item h3 { font-size: 15px; font-weight: 700; color: var(--text-primary); margin: 0 0 8px; }
+    .article-faq .faq-item p { font-size: 14px; color: var(--text-secondary); line-height: 1.8; margin: 0; }
+
     @media (max-width: 768px) {
       .article-container { padding: 24px 20px; }
       .article-header h1 { font-size: 22px; }
@@ -270,6 +276,11 @@
             '<p>烽享财税已协助超过200家企业完成金税四期切换，提供一站式税务合规解决方案：</p>',
             '<ul><li>税务健康体检：全面排查企业税务风险点，出具专业诊断报告。</li><li>合规方案设计：根据企业实际情况，量身定制税务合规方案。</li><li>系统切换支持：协助企业完成电子发票系统对接和申报流程优化。</li><li>持续跟踪服务：提供税务政策解读和日常咨询，确保企业长期合规。</li></ul>',
             '<div class="article-cta"><h3>需要金税四期合规方案？</h3><p>烽享财税专业团队为您一对一诊断，提供可落地的合规方案。</p><a href="contact.html" class="btn-primary">免费咨询</a></div>'
+          ],
+          faq: [
+            { q: "金税四期和金税三期最大的区别是什么？", a: "从\"以票控税\"转向\"以数治税\"：税务、银行、工商、海关等多部门数据打通，企业资金流、业务流、发票流全面透明，异常行为自动预警。" },
+            { q: "企业现在要为金税四期做哪些准备？", a: "三件事：规范发票管理（进销项匹配、四流合一）；确保申报数据与账簿、银行流水一致；建议每年做一次税务健康检查，提前排查风险点。" },
+            { q: "金税四期下哪些企业风险最高？", a: "公户私户混用、买发票补成本、收入长期不开票、社保与个税基数不一致的企业，都是大数据监管的重点对象。" }
           ]
         },
         {
@@ -443,6 +454,9 @@
         }
       ];
 
+      // 暴露给 schema 注入函数使用（原来在 IIFE 内不可见，导致 schema 一直用 fallback 数据）
+      window.articles = articles;
+
       var params = new URLSearchParams(window.location.search);
       var id = parseInt(params.get('id') || '1', 10);
       var article = articles.find(function(a) { return a.id === id; }) || articles[0];
@@ -453,6 +467,15 @@
       document.title = article.title + ' - 烽享财税';
 
       var tagName = article.category === 'policy' ? '政策解读' : article.category === 'industry' ? '行业资讯' : '公司动态';
+      var faqHtml = '';
+      if (article.faq && article.faq.length) {
+        faqHtml = '<div class="article-faq"><h2>常见问题</h2>';
+        article.faq.forEach(function(f) {
+          faqHtml += '<div class="faq-item"><h3>' + f.q + '</h3><p>' + f.a + '</p></div>';
+        });
+        faqHtml += '</div>';
+      }
+
       var html = '<div class="article-header">' +
         '<span class="article-tag ' + article.category + '">' + tagName + '</span>' +
         '<h1>' + article.title + '</h1>' +
@@ -460,7 +483,7 @@
         '<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>' + article.date + '</span>' +
         '<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>阅读 ' + article.views + '</span>' +
         '</div></div>' +
-        '<div class="article-body">' + article.body.join('') + '</div>' +
+        '<div class="article-body">' + article.body.join('') + faqHtml + '</div>' +
         '<div class="article-back">' +
         '<a href="news.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>返回行业动态</a>' +
         '</div>';
@@ -513,6 +536,25 @@
     s1.type = 'application/ld+json';
     s1.textContent = JSON.stringify(articleSchema);
     document.head.appendChild(s1);
+
+    // 1.5 FAQPage Schema（文章含 faq 字段时注入）
+    if (article.faq && article.faq.length) {
+      var faqSchema = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": article.faq.map(function(f) {
+          return {
+            "@type": "Question",
+            "name": f.q,
+            "acceptedAnswer": { "@type": "Answer", "text": f.a }
+          };
+        })
+      };
+      var s3 = document.createElement('script');
+      s3.type = 'application/ld+json';
+      s3.textContent = JSON.stringify(faqSchema);
+      document.head.appendChild(s3);
+    }
 
     // 2. BreadcrumbList Schema
     var breadcrumbSchema = {
