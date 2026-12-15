@@ -278,7 +278,8 @@ function lastmodOf(file) {
 }
 let urls = mainPages.map(([p, pr, cf]) => {
   const f = p === '/' ? 'index.html' : p;
-  return { loc: SITE + p, lastmod: lastmodOf(f), cf, pr };
+  const loc = p === '/' ? SITE + '/' : SITE + '/' + p;
+  return { loc, lastmod: lastmodOf(f), cf, pr };
 });
 for (let i = 1; i <= newsCount; i++) urls.push({ loc: SITE + '/news-' + i + '.html', lastmod: BUILD_DATE, cf: 'monthly', pr: '0.6' });
 for (const c of casesArr) urls.push({ loc: SITE + '/case-' + c.id + '.html', lastmod: BUILD_DATE, cf: 'monthly', pr: '0.6' });
