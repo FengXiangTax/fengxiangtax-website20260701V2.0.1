@@ -91,10 +91,17 @@
     }
   </style>
   <script src="js/tracking.js"></script>
-  <link rel="canonical" href="https://www.fengxiangld.cn/news-detail.html">
+  <link rel="canonical" href="https://www.fengxiangld.cn/news.html">
 <script>var _hmt = _hmt || [];(function() {var hm = document.createElement("script");hm.src = "https://hm.baidu.com/hm.js?119712cfe3f9e7ac3a66ff42374c03ae";var s = document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm, s);})();</script>
 <meta name="baidu-site-verification" content="codeva-YqjptmamZg" />
 <meta name="google-site-verification" content="uOpAfVH5bDkdSbfk2ntZ-e3tWuNgAGETM1rh2o__r3Y" />
+<script>
+    // 旧文章详情页兼容跳转到静态页
+    (function(){
+      var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
+      if (id >= 1 && id <= 11) { window.location.replace("news-" + id + ".html"); }
+    })();
+  </script>
 </head>
 <body>
 
@@ -563,7 +570,7 @@
       },
       "articleSection": section,
       "inLanguage": "zh-CN",
-      "url": "https://www.fengxiangld.cn/news-detail.html?id=" + id
+      "url": "https://www.fengxiangld.cn/news-" + id + ".html"
     };
 
     var s1 = document.createElement('script');

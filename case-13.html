@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>连锁餐饮品牌微信小程序开发 - 烽享财税案例</title>
+  <link rel="icon" href="images/biaoqianlogo.png">
+  <meta name="description" content="为某中式快餐品牌定制开发扫码点餐+会员管理微信小程序，整合堂食点单、外卖、储值卡、优惠券等功能模块，上线首月订单量突破3万单，人力成本降低30%，门店翻台率提升25%。">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "烽享财税客户案例",
+  "description": "烽享财税客户案例：灵活用工、数电发票、工商财税、税务咨询、企业服务五大业务线落地成果",
+  "numberOfItems": 17,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Article",
+        "name": "某物流平台灵活用工改造",
+        "url": "https://www.fengxiangld.cn/case-1.html",
+        "description": "为日单量超10万的物流平台搭建合规灵活用工体系，覆盖全国12个税源地，通过\"系统对接+税优匹配+资金分账\"三位一体方案，实现年度合规节支超300万元，平台运力合作方满意率达100%。",
+        "articleSection": "物流行业",
+        "datePublished": "2025",
+        "about": "企业规模：日单量超10万、合作司机3万+",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Article",
+        "name": "头部MCN机构灵活用工方案",
+        "url": "https://www.fengxiangld.cn/case-2.html",
+        "description": "为粉丝量过亿的头部MCN机构定制灵活用工方案，解决200+签约主播和达人的结算合规问题，通过\"个体户+委托代征+灵活用工\"三通路组合方案，降低企业综合税负约25%，主播到手收入提升18%。",
+        "articleSection": "直播行业",
+        "datePublished": "2025",
+        "about": "企业规模：200+签约主播，年GMV超50亿",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Article",
+        "name": "连锁零售企业数电发票改造",
+        "url": "https://www.fengxiangld.cn/case-3.html",
+        "description": "为拥有200+门店的连锁零售企业完成数电发票系统全面改造，对接ERP系统实现自动开票，日均开票量达5000+张，从POS收款到发票交付全流程自动化，发票开具时长从5分钟降至3秒。",
+        "articleSection": "零售行业",
+        "datePublished": "2025",
+        "about": "企业规模：全国200+连锁门店",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Article",
+        "name": "跨境电商公司全套工商注册",
+        "url": "https://www.fengxiangld.cn/case-4.html",
+        "description": "为跨境电商创业团队在广州、深圳、杭州三地完成公司注册、银行开户、税务登记、进出口资质办理全流程代办，从资料提交到拿证仅用3个工作日，帮助客户抢在亚马逊Prime Day大促前完成主体注册。",
+        "articleSection": "跨境电商",
+        "datePublished": "2025",
+        "about": "企业规模：广深杭三地三平台创业团队",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Article",
+        "name": "科技公司代理记账与软著申请",
+        "url": "https://www.fengxiangld.cn/case-5.html",
+        "description": "为AI创业公司提供从公司注册、代理记账、研发费用加计扣除到软件著作权申请的一站式服务，半年内成功申请软著5项，帮助企业享受研发费用加计扣除税收优惠超80万元。",
+        "articleSection": "科技行业",
+        "datePublished": "2025",
+        "about": "企业规模：3位合伙人的AI创业公司",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Article",
+        "name": "金税四期下某集团税务合规整改",
+        "url": "https://www.fengxiangld.cn/case-6.html",
+        "description": "协助某集团企业在金税四期全面上线前完成税务合规自查与整改，通过\"三阶段合规方法\"系统排查18个历史涉税风险点，建立常态化税务风控体系，顺利通过税务评估并获得纳税信用A级。",
+        "articleSection": "集团企业",
+        "datePublished": "2025",
+        "about": "企业规模：6家子公司，年营收超20亿",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Article",
+        "name": "电商企业税务稽查应对方案",
+        "url": "https://www.fengxiangld.cn/case-7.html",
+        "description": "为一家GMV超2亿的电商企业提供完整的税务稽查应对方案，通过\"数据自查+主动补税+稽查应对\"三步法，协助企业完成自查补税、申报调整，最终避免行政处罚，实现合规经营。",
+        "articleSection": "电商行业",
+        "datePublished": "2024",
+        "about": "企业规模：年GMV超2亿的多平台电商",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Article",
+        "name": "在线教育平台讲师结算合规",
+        "url": "https://www.fengxiangld.cn/case-8.html",
+        "description": "为在线教育机构设计讲师灵活用工结算方案，覆盖全国300+兼职讲师，通过\"个税核定+批量申报\"模式，实现个税合规申报零差错、讲师到手收入提升15%、企业运营成本降低20%。",
+        "articleSection": "教育行业",
+        "datePublished": "2024",
+        "about": "企业规模：300+兼职讲师，覆盖30城",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Article",
+        "name": "物业服务企业数电发票落地",
+        "url": "https://www.fengxiangld.cn/case-9.html",
+        "description": "为覆盖10城的物业集团成功部署数电发票系统，对接物业收费系统和业主APP，月均开票8000+张，实现物业管理费、停车费、维修费等全场景电子发票自动开具与归档，业主开票体验大幅提升。",
+        "articleSection": "物业服务",
+        "datePublished": "2024",
+        "about": "企业规模：50+项目覆盖10城，月开票8000+",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Article",
+        "name": "连锁餐饮品牌扫码开票系统",
+        "url": "https://www.fengxiangld.cn/case-10.html",
+        "description": "为拥有50+门店的连锁餐饮品牌搭建扫码开票系统，对接收银系统与税局数电发票接口，客户扫码即开票，开票效率提升80%，月均开票量达1.2万张，顾客满意度显著提高。",
+        "articleSection": "餐饮行业",
+        "datePublished": "2025",
+        "about": "企业规模：50+直营门店，月开票1.2万张",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Article",
+        "name": "OPC公司一站式财税综合服务",
+        "url": "https://www.fengxiangld.cn/case-11.html",
+        "description": "为一位创业者设立的OPC（一人有限公司）提供注册、记账、报税、社保、汇算清缴全流程财税综合服务，从公司注册到首年完整财税托管，帮助客户专注于业务增长，年度财税成本较自聘会计降低40%。",
+        "articleSection": "一人有限公司",
+        "datePublished": "2025",
+        "about": "企业规模：单人创业团队，OPC 咨询业务",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Article",
+        "name": "游戏出海企业税务合规计划方案",
+        "url": "https://www.fengxiangld.cn/case-12.html",
+        "description": "为一家年营收超5000万的游戏出海企业定制跨境税务合规计划方案，覆盖海外收入回流、转让定价、税收协定适用、增值税即征即退等核心环节，合法节税超百万元，助力企业合规出海。",
+        "articleSection": "游戏行业",
+        "datePublished": "2025",
+        "about": "企业规模：海外年流水超5000万",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Article",
+        "name": "连锁餐饮品牌微信小程序开发",
+        "url": "https://www.fengxiangld.cn/case-13.html",
+        "description": "为某中式快餐品牌定制开发扫码点餐+会员管理微信小程序，整合堂食点单、外卖、储值卡、优惠券等功能模块，上线首月订单量突破3万单，人力成本降低30%，门店翻台率提升25%。",
+        "articleSection": "餐饮行业",
+        "datePublished": "2025",
+        "about": "企业规模：广深15家直营门店，日客流2000+",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Article",
+        "name": "财税咨询公司品牌官网建设",
+        "url": "https://www.fengxiangld.cn/case-14.html",
+        "description": "为一家财税咨询公司搭建现代化品牌官网，集成在线预约、服务方案展示、客户案例、政策资讯等功能，采用响应式设计适配PC与移动端，上线后月均询盘量增长150%，品牌搜索排名提升至首页前三。",
+        "articleSection": "财税行业",
+        "datePublished": "2025",
+        "about": "企业规模：本地深耕型财税咨询公司",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Article",
+        "name": "本地商户地图推广方案落地",
+        "url": "https://www.fengxiangld.cn/case-15.html",
+        "description": "为20+本地商户（餐饮、美容、零售等）完成高德地图和百度地图的店铺入驻、POI信息优化及地图营销推广，帮助商户实现地图搜索曝光量平均提升200%，月均到店客流增加35%。",
+        "articleSection": "本地生活",
+        "datePublished": "2025",
+        "about": "企业规模：中小本地生活商户",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Article",
+        "name": "本地餐饮大众点评运营推广",
+        "url": "https://www.fengxiangld.cn/case-16.html",
+        "description": "为一家本地人气粤菜餐厅运营大众点评店铺，从零搭建店铺页面、优化团购套餐组合、管理用户评价与口碑，运营3个月后月均到店转化率提升65%，店铺评分从3.5分提升至4.8分。",
+        "articleSection": "餐饮行业",
+        "datePublished": "2025",
+        "about": "企业规模：广州番禺单体粤菜餐厅",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Article",
+        "name": "连锁餐厅数字化转型全案",
+        "url": "https://www.fengxiangld.cn/case-17.html",
+        "description": "为3家连锁湘菜餐厅提供从扫码点餐、后厨管理到会员营销的全链路数字化转型方案，打通堂食+外卖+私域三条增长线，上线后翻台率提升40%，月营收增长超50万元，会员复购率提升35%。",
+        "articleSection": "餐饮行业",
+        "datePublished": "2025",
+        "about": "企业规模：广州3家直营门店湘菜连锁",
+        "publisher": {
+          "@type": "Organization",
+          "name": "烽享财税",
+          "url": "https://www.fengxiangld.cn/"
+        }
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    .page-hero {
+      padding-top: calc(var(--header-height) + 60px);
+      padding-bottom: 40px;
+      background: linear-gradient(135deg, var(--primary-bg) 0%, #FFFFFF 100%);
+      text-align: center;
+    }
+    .page-hero h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+    .page-hero h1 .highlight { color: var(--primary); }
+    .page-hero p { font-size: 16px; color: var(--text-secondary); }
+    .breadcrumb {
+      padding: 16px 0;
+      font-size: 14px; color: var(--text-light);
+    }
+    .breadcrumb a { color: var(--text-secondary); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb .sep { margin: 0 8px; color: var(--text-light); }
+    .breadcrumb .current { color: var(--text-primary); font-weight: 500; }
+
+    .detail-section { padding: 40px 0 80px; }
+    .detail-container {
+      max-width: 860px; margin: 0 auto;
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 48px 60px;
+    }
+    .case-header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid var(--border-color); }
+    .case-tag {
+      display: inline-block;
+      font-size: 12px; font-weight: 600;
+      color: var(--primary); background: var(--primary-bg);
+      padding: 3px 10px; border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .case-header h2 { font-size: 28px; font-weight: 700; line-height: 1.4; margin-bottom: 12px; }
+    .case-meta-row {
+      display: flex; gap: 24px; flex-wrap: wrap;
+      font-size: 14px; color: var(--text-secondary);
+    }
+    .case-meta-row span { display: flex; align-items: center; gap: 6px; }
+    .case-meta-row svg { width: 16px; height: 16px; color: var(--primary); }
+
+    .case-summary {
+      background: var(--primary-bg);
+      border: 1px solid var(--primary-light);
+      border-radius: var(--radius-sm);
+      padding: 24px; margin-bottom: 40px;
+    }
+    .case-summary h4 { font-size: 14px; color: var(--primary); font-weight: 700; margin-bottom: 12px; }
+    .case-summary p { font-size: 15px; color: var(--text-primary); line-height: 1.8; margin: 0; }
+
+    .section-block { margin-bottom: 40px; }
+    .section-block h3 {
+      font-size: 20px; font-weight: 700; margin-bottom: 16px;
+      padding-left: 14px; border-left: 4px solid var(--primary);
+      color: var(--text-primary);
+    }
+    .section-block p { font-size: 15px; color: var(--text-secondary); line-height: 1.9; margin-bottom: 12px; }
+    .section-block ul { padding-left: 20px; margin-bottom: 12px; }
+    .section-block ul li {
+      font-size: 15px; color: var(--text-secondary);
+      line-height: 1.9; margin-bottom: 8px;
+      position: relative;
+    }
+    .section-block ul li::before {
+      content: '';
+      display: inline-block;
+      width: 6px; height: 6px;
+      background: var(--primary);
+      border-radius: 50%;
+      margin-right: 10px;
+      vertical-align: middle;
+      margin-top: -2px;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px; margin: 24px 0;
+    }
+    .metric-card {
+      background: linear-gradient(135deg, var(--primary-bg), #fff);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 20px; text-align: center;
+    }
+    .metric-card .metric-value {
+      font-size: 28px; font-weight: 800; color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .metric-card .metric-label { font-size: 13px; color: var(--text-secondary); }
+
+    .flow-diagram {
+      background: var(--bg-light);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 32px 24px;
+      margin: 24px 0;
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+    }
+
+    .result-box {
+      background: linear-gradient(135deg, #FAB000, #E0B400);
+      color: #4A3000;
+      border-radius: var(--radius-md);
+      padding: 32px; margin: 32px 0;
+    }
+    .result-box h4 { font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+    .result-box ul { padding-left: 20px; }
+    .result-box ul li { font-size: 15px; line-height: 2; margin-bottom: 4px; }
+
+    .back-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      color: var(--primary); font-weight: 600; font-size: 15px;
+      text-decoration: none; margin-bottom: 24px;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    @media (max-width: 768px) {
+      .detail-container { padding: 32px 24px; }
+      .case-header h2 { font-size: 22px; }
+      .metric-grid { grid-template-columns: 1fr 1fr; }
+      .flow-diagram { padding: 16px 8px; }
+    }
+  </style>
+  <script src="js/tracking.js"></script>
+  <link rel="canonical" href="https://www.fengxiangld.cn/case-13.html">
+<script>var _hmt = _hmt || [];(function() {var hm = document.createElement("script");hm.src = "https://hm.baidu.com/hm.js?119712cfe3f9e7ac3a66ff42374c03ae";var s = document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm, s);})();</script>
+<meta name="baidu-site-verification" content="codeva-YqjptmamZg" />
+<meta name="google-site-verification" content="uOpAfVH5bDkdSbfk2ntZ-e3tWuNgAGETM1rh2o__r3Y" />
+<script>
+    // 旧案例详情页兼容跳转到静态页
+    (function(){
+      var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
+      if (id >= 1 && id <= 17) { window.location.replace("case-" + id + ".html"); }
+    })();
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "连锁餐饮品牌微信小程序开发",
+  "description": "为某中式快餐品牌定制开发扫码点餐+会员管理微信小程序，整合堂食点单、外卖、储值卡、优惠券等功能模块，上线首月订单量突破3万单，人力成本降低30%，门店翻台率提升25%。",
+  "articleSection": "餐饮行业",
+  "datePublished": "2025",
+  "dateModified": "2025",
+  "about": "企业规模：广深15家直营门店，日客流2000+",
+  "author": {
+    "@type": "Organization",
+    "name": "烽享财税",
+    "url": "https://www.fengxiangld.cn"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "烽享财税",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.fengxiangld.cn/images/logo.png"
+    }
+  },
+  "inLanguage": "zh-CN",
+  "mainEntityOfPage": "https://www.fengxiangld.cn/case-13.html",
+  "url": "https://www.fengxiangld.cn/case-13.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://www.fengxiangld.cn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "客户案例",
+      "item": "https://www.fengxiangld.cn/cases.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "连锁餐饮品牌微信小程序开发",
+      "item": "https://www.fengxiangld.cn/case-13.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <img src="images/logo.png" alt="烽享财税" style="height:48px;vertical-align:middle;">
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我们</a>
+        <div class="dropdown">
+          <a href="services.html">主营业务</a>
+          <div class="dropdown-menu">
+            <a href="service-flexible.html">灵活用工</a>
+            <a href="service-invoice.html">数电发票</a>
+            <a href="service-business.html">工商财税</a>
+            <a href="service-tax.html">税务咨询</a>
+            <a href="service-enterprise.html">企业服务</a>
+          </div>
+        </div>
+        <a href="cases.html" class="active">客户案例</a>
+        <a href="news.html">行业动态</a>
+        <a href="faq.html" style="color:var(--primary);font-weight:600;">常见问题</a>
+        <a href="https://www.fengxiangld.com/" target="_blank" rel="noopener">税费测算</a>
+        <a href="pricing.html">收费标准</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:15217609018" class="btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          152-1760-9018
+        </a>
+        <a href="contact.html" class="btn-primary">免费咨询</a>
+      </div>
+      <div class="header-mascot">
+        <picture><source srcset="images/bee-mascot-sm.webp" type="image/webp"><img src="images/bee-mascot-sm.png" alt="烽享IP形象" width="65" height="72" loading="eager"></picture>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">首页</a>
+    <a href="about.html">关于我们</a>
+    <a href="services.html">主营业务</a>
+    <div class="mobile-dropdown-menu">
+      <a href="service-flexible.html">灵活用工</a>
+      <a href="service-invoice.html">数电发票</a>
+      <a href="service-business.html">工商财税</a>
+      <a href="service-tax.html">税务咨询</a>
+      <a href="service-enterprise.html">企业服务</a>
+    </div>
+    <a href="cases.html" class="active">客户案例</a>
+    <a href="news.html">行业动态</a>
+    <a href="faq.html" style="color:var(--primary);">常见问题</a>
+    <a href="https://www.fengxiangld.com/" target="_blank" rel="noopener">税费测算</a>
+    <a href="pricing.html">收费标准</a>
+    <a href="contact.html">联系我们</a>
+    <div class="mobile-cta"><a href="tel:15217609018" class="btn-primary" style="justify-content:center;">电话咨询</a></div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1><span class="highlight">客户案例详情</span></h1>
+      <p>完整落地过程 · 逻辑图解 · 成果展示</p>
+    </div>
+  </section>
+
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="index.html">首页</a><span class="sep">/</span><a href="cases.html">客户案例</a><span class="sep">/</span><span class="current" id="breadcrumbTitle">连锁餐饮品牌微信小程序开发</span>
+    </div>
+  </div>
+
+  <section class="detail-section">
+    <div class="container">
+      <div class="detail-container" id="caseContent"><a href="cases.html" class="back-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>返回客户案例</a><div class="case-header"><span class="case-tag">企业服务</span><h2>连锁餐饮品牌微信小程序开发</h2><div class="case-meta-row"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>餐饮行业</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>规模：广深15家直营门店，日客流2000+</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2025年</span></div></div><div class="case-summary"><h4>案例概览</h4><p>为某中式快餐品牌定制开发扫码点餐+会员管理微信小程序，整合堂食点单、外卖、储值卡、优惠券等功能模块，上线首月订单量突破3万单，人力成本降低30%，门店翻台率提升25%。</p></div><div class="metric-grid"><div class="metric-card"><div class="metric-value">3万+</div><div class="metric-label">首月订单量</div></div><div class="metric-card"><div class="metric-value">-30%</div><div class="metric-label">人力成本降低</div></div><div class="metric-card"><div class="metric-value">15家</div><div class="metric-label">覆盖门店</div></div><div class="metric-card"><div class="metric-value">+25%</div><div class="metric-label">翻台率提升</div></div></div><div class="section-block"><h3>项目背景</h3><p>该中式快餐品牌在广深两地拥有15家直营门店，日均客流量约2000人次。传统点餐方式依赖服务员手写菜单→厨房传菜模式，高峰期排队时间长、错单率高、会员体系缺乏数字化管理工具。品牌方希望开发一套小程序解决全链路数字化问题。</p></div><div class="section-block"><h3>核心挑战</h3><ul><li>多门店统一管理：15家门店菜单、价格、库存需统一后台管理但支持差异化配置</li><li>高峰期并发处理：午晚高峰时段单店并发点单量可达200+，需保证系统稳定</li><li>会员体系整合：打通原有储值卡余额、积分、优惠券等数据</li><li>厨房出单对接：需与后厨打印机、显示屏实时联动，确保出餐效率</li></ul></div><div class="section-block"><h3>解决方案</h3><ul><li>微信小程序开发：基于微信原生框架开发扫码点餐小程序，支持堂食扫码、外卖下单、预约到店三种场景</li><li>统一运营后台：搭建多门店管理后台，实现菜单管理、订单管理、会员管理、营销活动配置的一站式操作</li><li>后厨联动系统：通过蓝牙/网络打印机实现自动出单，后厨显示屏实时显示待做订单队列</li><li>会员营销模块：打通微信支付卡包，实现储值卡、积分兑换、裂变优惠券等多种会员玩法</li></ul></div><div class="section-block"><h3>落地流程</h3><div style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid var(--border-color);"><div style="flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--primary);color:#4A3000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">1</div><div style="flex:1;"><div style="font-weight:700;font-size:14px;color:var(--text-primary);margin-bottom:4px;">需求调研 <span style="font-weight:400;color:var(--text-light);font-size:12px;">（2天）</span></div><div style="font-size:13px;color:var(--text-secondary);line-height:1.7;">门店实地调研、梳理业务流程、输出PRD</div></div></div><div style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid var(--border-color);"><div style="flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--primary);color:#4A3000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">2</div><div style="flex:1;"><div style="font-weight:700;font-size:14px;color:var(--text-primary);margin-bottom:4px;">UI设计 <span style="font-weight:400;color:var(--text-light);font-size:12px;">（3天）</span></div><div style="font-size:13px;color:var(--text-secondary);line-height:1.7;">小程序界面设计+多门店管理后台原型设计</div></div></div><div style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid var(--border-color);"><div style="flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--primary);color:#4A3000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">3</div><div style="flex:1;"><div style="font-weight:700;font-size:14px;color:var(--text-primary);margin-bottom:4px;">开发阶段 <span style="font-weight:400;color:var(--text-light);font-size:12px;">（3天）</span></div><div style="font-size:13px;color:var(--text-secondary);line-height:1.7;">前后端同步开发，小程序端+管理后台+打印机对接</div></div></div><div style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid var(--border-color);"><div style="flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--primary);color:#4A3000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">4</div><div style="flex:1;"><div style="font-weight:700;font-size:14px;color:var(--text-primary);margin-bottom:4px;">测试上线 <span style="font-weight:400;color:var(--text-light);font-size:12px;">（2天）</span></div><div style="font-size:13px;color:var(--text-secondary);line-height:1.7;">内测+灰度发布+全量上线</div></div></div><div style="display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid var(--border-color);"><div style="flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--primary);color:#4A3000;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">5</div><div style="flex:1;"><div style="font-weight:700;font-size:14px;color:var(--text-primary);margin-bottom:4px;">运营支持 <span style="font-weight:400;color:var(--text-light);font-size:12px;">（持续）</span></div><div style="font-size:13px;color:var(--text-secondary);line-height:1.7;">员工培训、运营数据分析、迭代优化</div></div></div></div><div class="section-block"><h3>业务逻辑图</h3><div class="flow-diagram"><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;"><defs><marker id="a13" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#FAB000"/></marker></defs><rect x="30" y="10" width="160" height="60" rx="10" fill="#FFF8E1" stroke="#FAB000" stroke-width="2"/><text x="110" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#E0B400">顾客扫码点餐</text><text x="110" y="54" text-anchor="middle" font-size="12" fill="#888">微信扫桌码</text><line x1="190" y1="40" x2="240" y2="40" stroke="#FAB000" stroke-width="2" marker-end="url(#a13)"/><rect x="250" y="10" width="160" height="60" rx="10" fill="#FFF8E1" stroke="#FFD545" stroke-width="2"/><text x="330" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#C98A00">小程序下单</text><text x="330" y="54" text-anchor="middle" font-size="12" fill="#888">堂食/外卖/预约</text><line x1="410" y1="40" x2="460" y2="40" stroke="#FAB000" stroke-width="2" marker-end="url(#a13)"/><rect x="470" y="10" width="160" height="60" rx="10" fill="#FFF0C4" stroke="#FAB000" stroke-width="2"/><text x="550" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#A67A00">后厨出单</text><text x="550" y="54" text-anchor="middle" font-size="12" fill="#888">蓝牙打印机联动</text><line x1="190" y1="40" x2="110" y2="110" stroke="#FAB000" stroke-width="1.5" marker-end="url(#a13)"/><line x1="410" y1="40" x2="330" y2="110" stroke="#FAB000" stroke-width="1.5" marker-end="url(#a13)"/><line x1="550" y1="40" x2="550" y2="110" stroke="#FAB000" stroke-width="1.5" marker-end="url(#a13)"/><rect x="30" y="120" width="160" height="55" rx="8" fill="#f5f5f5" stroke="#ddd" stroke-width="1"/><text x="110" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#333">微信支付</text><text x="110" y="162" text-anchor="middle" font-size="11" fill="#888">储值卡/优惠券</text><rect x="250" y="120" width="160" height="55" rx="8" fill="#f5f5f5" stroke="#ddd" stroke-width="1"/><text x="330" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#333">会员管理</text><text x="330" y="162" text-anchor="middle" font-size="11" fill="#888">积分·等级·标签</text><rect x="470" y="120" width="160" height="55" rx="8" fill="#f5f5f5" stroke="#ddd" stroke-width="1"/><text x="550" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#333">运营后台</text><text x="550" y="162" text-anchor="middle" font-size="11" fill="#888">菜单/订单/数据</text><line x1="110" y1="175" x2="110" y2="210" stroke="#FAB000" stroke-width="1.5" marker-end="url(#a13)"/><line x1="330" y1="175" x2="330" y2="210" stroke="#FAB000" stroke-width="1.5" marker-end="url(#a13)"/><line x1="550" y1="175" x2="550" y2="210" stroke="#FAB000" stroke-width="1.5" marker-end="url(#a13)"/><rect x="30" y="220" width="160" height="45" rx="8" fill="#fff8e1" stroke="#FAB000" stroke-width="1.5"/><text x="110" y="240" text-anchor="middle" font-size="12" font-weight="700" fill="#C98A00">裂变优惠券</text><text x="110" y="257" text-anchor="middle" font-size="11" fill="#888">分享得券·老带新</text><rect x="250" y="220" width="160" height="45" rx="8" fill="#FFF0C4" stroke="#FAB000" stroke-width="1.5"/><text x="330" y="240" text-anchor="middle" font-size="12" font-weight="700" fill="#A67A00">精准推送</text><text x="330" y="257" text-anchor="middle" font-size="11" fill="#888">生日/沉睡唤醒</text><rect x="470" y="220" width="160" height="45" rx="8" fill="#FFF8E1" stroke="#FFD545" stroke-width="1.5"/><text x="550" y="240" text-anchor="middle" font-size="12" font-weight="700" fill="#C98A00">数据报表</text><text x="550" y="257" text-anchor="middle" font-size="11" fill="#888">营收/客单/复购率</text><rect x="180" y="285" width="300" height="30" rx="15" fill="#FAB000" opacity="0.15"/><text x="330" y="305" text-anchor="middle" font-size="12" font-weight="700" fill="#E0B400">首月3万+订单 · 人力降低30% · 翻台率+25%</text></svg></div></div><div class="result-box"><h4>落地成果</h4><ul><li>首月成绩：小程序上线首月订单量突破3万单，日均订单量稳定在1000+</li><li>降本增效：门店服务员缩减30%，人力成本显著降低</li><li>翻台率提升：扫码点餐+后厨联动使出餐时间缩短40%，翻台率提升25%</li><li>会员增长：会员模块上线后储值卡充值金额月均增长50%，复购率提升20%</li></ul></div></div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>想成为我们的下一个成功案例？</h2>
+      <p>立即联系我们，获取专属财税解决方案</p>
+      <a href="contact.html" class="btn-white">
+        免费咨询
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p>广东烽享联动信息科技有限公司<br>广州烽享云科技信息有限公司<br>广州烽享企业服务有限公司<br>一站式企业全生命周期财税服务平台<br>秉承"分享、专注、审慎"的企业价值观</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="微信" title="微信">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 01.213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 00.167-.054l1.903-1.114a.864.864 0 01.717-.098 10.16 10.16 0 002.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 014.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178 1.17 1.17 0 01-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 01.598.082l1.584.926a.272.272 0 00.14.046c.133 0 .241-.11.241-.245 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 01-.023-.156.49.49 0 01.201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-7.062-6.122zm-2.036 2.84c.535 0 .969.44.969.982a.976.976 0 01-.969.983.976.976 0 01-.969-.983c0-.542.434-.983.97-.983zm4.844 0c.535 0 .969.44.969.982a.976.976 0 01-.969.983.976.976 0 01-.969-.983c0-.542.434-.983.969-.983z"/></svg>
+              <div class="qr-tooltip"><img src="images/wechat.png" alt="微信二维码"></div>
+            </a>
+            <a href="#" class="social-link" aria-label="微信视频号" title="微信视频号">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              <div class="qr-tooltip"><img src="images/shipinhao.png" alt="视频号二维码"></div>
+            </a>
+            <a href="#" class="social-link" aria-label="抖音" title="抖音">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+              <div class="qr-tooltip"><img src="images/douyin.png" alt="抖音二维码"></div>
+            </a>
+            <a href="#" class="social-link" aria-label="微信公众号" title="微信公众号">
+              <img src="images/gzhlogo.png" alt="微信公众号" style="width:18px;height:18px;object-fit:contain;">
+              <div class="qr-tooltip"><img src="images/gzh.jpg" alt="公众号二维码"></div>
+            </a>
+          
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>主营业务</h4>
+          <a href="service-flexible.html">灵活用工</a>
+                    <a href="service-invoice.html">数电发票</a>
+          <a href="service-business.html">工商财税</a>
+          <a href="service-tax.html">税务咨询</a>
+          <a href="service-enterprise.html">企业服务</a>
+        </div>
+        <div class="footer-col">
+          <h4>常见问题</h4>
+          <a href="faq.html">全部FAQ</a>
+          <a href="faq.html#flexible">灵活用工</a>
+          <a href="faq.html#invoice">数电发票</a>
+          <a href="faq.html#business">工商注册</a>
+          <a href="faq.html#tax">税务合规</a>
+          <a href="faq.html#about">关于我们</a>
+        </div>
+        <div class="footer-col">
+          <h4>关于烽享</h4>
+          <a href="about.html">公司介绍</a>
+          <a href="cases.html">客户案例</a>
+          <a href="news.html">行业动态</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系我们</h4>
+          <a href="mailto:market@fengxiangtax.com">market@fengxiangtax.com</a>
+          <a href="tel:15217609018">152-1760-9018</a>
+          <a href="contact.html">在线咨询</a>
+          <a href="https://map.baidu.com/search/广州市海珠区新港中路397号" target="_blank">广州市海珠区新港中路397号 T.I.T创意园自编3-9号</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>
+          <span>&copy; 2023-2026 烽享财税 FengXiangTax. All Rights Reserved.</span>
+        </div>
+        <div>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2024339069号</a>
+          &nbsp;|&nbsp;
+          <img src="images/gonganlogo.png" alt="公安备案" style="height:14px;vertical-align:middle;margin-right:4px;"><a href="https://beian.mps.gov.cn/" target="_blank" rel="noopener">粤公网安备44010602011937号</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <!-- 正文已由 build-static.js 固化为静态 HTML -->
+
+</body>
+</html>

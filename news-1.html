@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>金税四期全面推开，企业该如何做好税务合规准备？ - 烽享财税</title>
+  <link rel="icon" href="images/biaoqianlogo.png">
+  <meta name="description" content="随着金税四期系统在全国范围内逐步上线，企业面临的税务监管环境发生深刻变化。本文从发票管理、申报流程、风险排查三个维度，为企业提供可落地的合规方案。…">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-hero {
+      padding-top: calc(var(--header-height) + 60px);
+      padding-bottom: 40px;
+      background: linear-gradient(135deg, var(--primary-bg) 0%, #FFFFFF 100%);
+      text-align: center;
+    }
+    .page-hero h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+    .page-hero h1 .highlight { color: var(--primary); }
+    .page-hero p { font-size: 16px; color: var(--text-secondary); }
+
+    .breadcrumb {
+      padding: 16px 0;
+      font-size: 14px; color: var(--text-light);
+    }
+    .breadcrumb a { color: var(--text-secondary); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb .sep { margin: 0 8px; color: var(--text-light); }
+    .breadcrumb .current { color: var(--text-primary); font-weight: 500; }
+
+    .article-section { padding: 40px 0 80px; }
+    .article-container {
+      max-width: 800px; margin: 0 auto;
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 48px 60px;
+    }
+    .article-header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid var(--border-color); }
+    .article-tag {
+      display: inline-block;
+      font-size: 12px; font-weight: 600;
+      padding: 3px 12px; border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .article-tag.policy { color: #8A6500; background: #FFE9A8; }
+    .article-tag.industry { color: #C98A00; background: #FFF0C4; }
+    .article-tag.company { color: #E0B400; background: #FFF8E1; }
+    .article-header h1 { font-size: 28px; font-weight: 700; line-height: 1.5; margin-bottom: 16px; }
+    .article-meta { display: flex; gap: 20px; font-size: 14px; color: var(--text-light); }
+    .article-meta span { display: flex; align-items: center; gap: 6px; }
+    .article-meta svg { width: 14px; height: 14px; }
+
+    .article-body { font-size: 16px; line-height: 1.9; color: var(--text-primary); }
+    .article-body h2 { font-size: 22px; font-weight: 700; margin: 32px 0 16px; color: var(--text-primary); }
+    .article-body h2 .highlight { color: var(--primary); }
+    .article-body h3 { font-size: 18px; font-weight: 600; margin: 24px 0 12px; color: var(--text-primary); }
+    .article-body p { margin-bottom: 16px; color: var(--text-secondary); }
+    .article-body p.lead { font-size: 17px; color: var(--text-primary); font-weight: 500; }
+    .article-body ul, .article-body ol { margin-bottom: 16px; padding-left: 24px; }
+    .article-body li { margin-bottom: 8px; color: var(--text-secondary); }
+    .article-body strong { color: var(--text-primary); font-weight: 600; }
+    .article-body a { color: var(--primary); text-decoration: none; }
+    .article-body a:hover { text-decoration: underline; }
+
+    .article-back { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border-color); }
+    .article-back a { display: inline-flex; align-items: center; gap: 8px; color: var(--primary); font-weight: 600; text-decoration: none; }
+    .article-back a:hover { gap: 12px; }
+    .article-back a svg { transition: var(--transition); }
+
+    .article-loading { text-align: center; padding: 80px 0; color: var(--text-light); }
+
+    .article-cta {
+      margin-top: 40px; padding: 28px 32px;
+      background: var(--primary-bg); border-radius: var(--radius-md);
+    }
+    .article-cta h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .article-cta p { font-size: 14px; color: var(--text-secondary); margin-bottom: 16px; }
+
+    .article-faq { margin-top: 40px; padding-top: 8px; }
+    .article-faq h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; }
+    .article-faq .faq-item { padding: 16px 20px; margin-bottom: 12px; background: var(--primary-bg); border-radius: var(--radius-sm); }
+    .article-faq .faq-item h3 { font-size: 15px; font-weight: 700; color: var(--text-primary); margin: 0 0 8px; }
+    .article-faq .faq-item p { font-size: 14px; color: var(--text-secondary); line-height: 1.8; margin: 0; }
+
+    @media (max-width: 768px) {
+      .article-container { padding: 24px 20px; }
+      .article-header h1 { font-size: 22px; }
+      .article-body h2 { font-size: 20px; }
+      .article-body h3 { font-size: 16px; }
+      .page-hero h1 { font-size: 28px; }
+    }
+  </style>
+  <script src="js/tracking.js"></script>
+  <link rel="canonical" href="https://www.fengxiangld.cn/news-1.html">
+<script>var _hmt = _hmt || [];(function() {var hm = document.createElement("script");hm.src = "https://hm.baidu.com/hm.js?119712cfe3f9e7ac3a66ff42374c03ae";var s = document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm, s);})();</script>
+<meta name="baidu-site-verification" content="codeva-YqjptmamZg" />
+<meta name="google-site-verification" content="uOpAfVH5bDkdSbfk2ntZ-e3tWuNgAGETM1rh2o__r3Y" />
+<script>
+    // 旧文章详情页兼容跳转到静态页
+    (function(){
+      var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
+      if (id >= 1 && id <= 11) { window.location.replace("news-" + id + ".html"); }
+    })();
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "金税四期全面推开，企业该如何做好税务合规准备？",
+  "description": "随着金税四期系统在全国范围内逐步上线，企业面临的税务监管环境发生深刻变化。本文从发票管理、申报流程、风险排查三个维度，为企业提供可落地的合规方案。…",
+  "datePublished": "2026-06-28",
+  "dateModified": "2026-06-28",
+  "author": {
+    "@type": "Organization",
+    "name": "烽享财税",
+    "url": "https://www.fengxiangld.cn"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "烽享财税",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.fengxiangld.cn/images/logo.png"
+    }
+  },
+  "articleSection": "政策解读",
+  "inLanguage": "zh-CN",
+  "mainEntityOfPage": "https://www.fengxiangld.cn/news-1.html",
+  "url": "https://www.fengxiangld.cn/news-1.html",
+  "image": "https://www.fengxiangld.cn/images/logo.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "金税四期和金税三期最大的区别是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "从\"以票控税\"转向\"以数治税\"：税务、银行、工商、海关等多部门数据打通，企业资金流、业务流、发票流全面透明，异常行为自动预警。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "企业现在要为金税四期做哪些准备？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "三件事：规范发票管理（进销项匹配、四流合一）；确保申报数据与账簿、银行流水一致；建议每年做一次税务健康检查，提前排查风险点。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "金税四期下哪些企业风险最高？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公户私户混用、买发票补成本、收入长期不开票、社保与个税基数不一致的企业，都是大数据监管的重点对象。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://www.fengxiangld.cn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "行业动态",
+      "item": "https://www.fengxiangld.cn/news.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "金税四期全面推开，企业该如何做好税务合规准备？",
+      "item": "https://www.fengxiangld.cn/news-1.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <img src="images/logo.png" alt="烽享财税" style="height:48px;vertical-align:middle;">
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我们</a>
+        <div class="dropdown">
+          <a href="services.html">主营业务</a>
+          <div class="dropdown-menu">
+            <a href="service-flexible.html">灵活用工</a>
+            <a href="service-invoice.html">数电发票</a>
+            <a href="service-business.html">工商财税</a>
+            <a href="service-tax.html">税务咨询</a>
+            <a href="service-enterprise.html">企业服务</a>
+          </div>
+        </div>
+        <a href="cases.html">客户案例</a>
+        <a href="news.html" class="active">行业动态</a>
+        <a href="faq.html" style="color:var(--primary);font-weight:600;">常见问题</a>
+        <a href="https://www.fengxiangld.com/" target="_blank" rel="noopener">税费测算</a>
+        <a href="pricing.html">收费标准</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:15217609018" class="btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          152-1760-9018
+        </a>
+        <a href="contact.html" class="btn-primary">免费咨询</a>
+      </div>
+      <div class="header-mascot">
+        <picture><source srcset="images/bee-mascot-sm.webp" type="image/webp"><img src="images/bee-mascot-sm.png" alt="烽享IP形象" width="65" height="72" loading="eager"></picture>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">首页</a>
+    <a href="about.html">关于我们</a>
+    <a href="services.html">主营业务</a>
+    <div class="mobile-dropdown-menu">
+      <a href="service-flexible.html">灵活用工</a>
+      <a href="service-invoice.html">数电发票</a>
+      <a href="service-business.html">工商财税</a>
+      <a href="service-tax.html">税务咨询</a>
+      <a href="service-enterprise.html">企业服务</a>
+    </div>
+    <a href="cases.html">客户案例</a>
+    <a href="news.html" class="active">行业动态</a>
+    <a href="faq.html" style="color:var(--primary);">常见问题</a>
+    <a href="https://www.fengxiangld.com/" target="_blank" rel="noopener">税费测算</a>
+    <a href="pricing.html">收费标准</a>
+    <a href="contact.html">联系我们</a>
+    <div class="mobile-cta"><a href="tel:15217609018" class="btn-primary" style="justify-content:center;">电话咨询</a></div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1><span class="highlight">行业详情</span></h1>
+      <p>深入了解财税政策动态与行业趋势</p>
+    </div>
+  </section>
+
+  <section class="article-section">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a><span class="sep">/</span><a href="news.html">行业动态</a><span class="sep">/</span><span class="current" id="articleBreadcrumb">金税四期全面推开，企业该如何做好税务合规准备？</span>
+      </div>
+      <div class="article-container" id="articleContainer">
+        <div class="article-header"><span class="article-tag policy">政策解读</span><h1>金税四期全面推开，企业该如何做好税务合规准备？</h1><div class="article-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>2026-06-28</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>阅读 2.3k</span></div></div><div class="article-body"><p class="lead">随着金税四期系统在全国范围内逐步上线，企业面临的税务监管环境发生深刻变化。本文从发票管理、申报流程、风险排查三个维度，为企业提供可落地的合规方案。</p><h2>一、金税四期带来的<span class="highlight">核心变化</span></h2><p>金税四期相比三期，最大的变化是从"以票控税"向"以数治税"转型。税务局将通过大数据、云计算等技术手段，实现对纳税人全方位的税务监管。具体表现为：</p><ul><li><strong>全电子发票全面推广：</strong>所有发票信息都将纳入税务系统，实现发票全生命周期管理。</li><li><strong>多部门数据打通：</strong>税务、银行、工商、海关等部门数据实现共享，企业资金流、物流、信息流全面透明。</li><li><strong>智能风险预警：</strong>系统自动识别异常交易、虚开发票等风险行为，实现精准打击。</li></ul><h2>二、发票管理的合规要点</h2><p>发票管理是金税四期监管的核心。企业需要建立完善的发票管理制度：</p><ol><li>所有发票必须通过电子发票服务平台开具，确保发票信息真实、完整。</li><li>建立发票审核机制，对异常发票（如品名与经营范围不符、金额异常等）进行重点审查。</li><li>定期进行发票自查，确保进销项匹配、发票流与资金流一致。</li><li>妥善保管发票相关凭证，包括合同、物流单据、银行流水等，以备税务稽查。</li></ol><h2>三、申报流程的优化建议</h2><p>在金税四期环境下，纳税申报的准确性和及时性至关重要。企业应当：</p><ul><li>按时完成纳税申报，避免逾期申报带来的信用扣分。</li><li>确保申报数据与财务账簿、银行流水一致，数据差异将成为税务关注的重点。</li><li>充分利用电子税务局的功能，实现申报流程的自动化和智能化。</li><li>关注税务政策动态，及时调整申报策略。</li></ul><h2>四、烽享财税的合规服务</h2><p>烽享财税已协助超过200家企业完成金税四期切换，提供一站式税务合规解决方案：</p><ul><li>税务健康体检：全面排查企业税务风险点，出具专业诊断报告。</li><li>合规方案设计：根据企业实际情况，量身定制税务合规方案。</li><li>系统切换支持：协助企业完成电子发票系统对接和申报流程优化。</li><li>持续跟踪服务：提供税务政策解读和日常咨询，确保企业长期合规。</li></ul><div class="article-cta"><h3>需要金税四期合规方案？</h3><p>烽享财税专业团队为您一对一诊断，提供可落地的合规方案。</p><a href="contact.html" class="btn-primary">免费咨询</a></div><div class="article-faq"><h2>常见问题</h2><div class="faq-item"><h3>金税四期和金税三期最大的区别是什么？</h3><p>从"以票控税"转向"以数治税"：税务、银行、工商、海关等多部门数据打通，企业资金流、业务流、发票流全面透明，异常行为自动预警。</p></div><div class="faq-item"><h3>企业现在要为金税四期做哪些准备？</h3><p>三件事：规范发票管理（进销项匹配、四流合一）；确保申报数据与账簿、银行流水一致；建议每年做一次税务健康检查，提前排查风险点。</p></div><div class="faq-item"><h3>金税四期下哪些企业风险最高？</h3><p>公户私户混用、买发票补成本、收入长期不开票、社保与个税基数不一致的企业，都是大数据监管的重点对象。</p></div></div></div><div class="article-back"><a href="news.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>返回行业动态</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>获取专属财税合规方案</h2>
+      <p>不确定如何应对政策变化？立即咨询烽享财税专家团队</p>
+      <a href="contact.html" class="btn-white">
+        免费咨询
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p>广东烽享联动信息科技有限公司<br>广州烽享云科技信息有限公司<br>广州烽享企业服务有限公司<br>一站式企业全生命周期财税服务平台<br>秉承"分享、专注、审慎"的企业价值观</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="微信" title="微信">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 01.213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 00.167-.054l1.903-1.114a.864.864 0 01.717-.098 10.16 10.16 0 002.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 014.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178 1.17 1.17 0 01-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 01.598.082l1.584.926a.272.272 0 00.14.046c.133 0 .241-.11.241-.245 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 01-.023-.156.49.49 0 01.201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-7.062-6.122zm-2.036 2.84c.535 0 .969.44.969.982a.976.976 0 01-.969.983.976.976 0 01-.969-.983c0-.542.434-.983.97-.983zm4.844 0c.535 0 .969.44.969.982a.976.976 0 01-.969.983.976.976 0 01-.969-.983c0-.542.434-.983.969-.983z"/></svg>
+              <div class="qr-tooltip"><img src="images/wechat.png" alt="微信二维码"></div>
+            </a>
+            <a href="#" class="social-link" aria-label="微信视频号" title="微信视频号">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              <div class="qr-tooltip"><img src="images/shipinhao.png" alt="视频号二维码"></div>
+            </a>
+            <a href="#" class="social-link" aria-label="抖音" title="抖音">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+              <div class="qr-tooltip"><img src="images/douyin.png" alt="抖音二维码"></div>
+            </a>
+            <a href="#" class="social-link" aria-label="微信公众号" title="微信公众号">
+              <img src="images/gzhlogo.png" alt="微信公众号" style="width:18px;height:18px;object-fit:contain;">
+              <div class="qr-tooltip"><img src="images/gzh.jpg" alt="公众号二维码"></div>
+            </a>
+          
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>主营业务</h4>
+          <a href="service-flexible.html">灵活用工</a>
+                    <a href="service-invoice.html">数电发票</a>
+          <a href="service-business.html">工商财税</a>
+          <a href="service-tax.html">税务咨询</a>
+          <a href="service-enterprise.html">企业服务</a>
+        </div>
+        <div class="footer-col">
+          <h4>常见问题</h4>
+          <a href="faq.html">全部FAQ</a>
+          <a href="faq.html#flexible">灵活用工</a>
+          <a href="faq.html#invoice">数电发票</a>
+          <a href="faq.html#business">工商注册</a>
+          <a href="faq.html#tax">税务合规</a>
+          <a href="faq.html#about">关于我们</a>
+        </div>
+        <div class="footer-col">
+          <h4>关于烽享</h4>
+          <a href="about.html">公司介绍</a>
+          <a href="cases.html">客户案例</a>
+          <a href="news.html">行业动态</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系我们</h4>
+          <a href="mailto:market@fengxiangtax.com">market@fengxiangtax.com</a>
+          <a href="tel:15217609018">152-1760-9018</a>
+          <a href="contact.html">在线咨询</a>
+          <a href="https://map.baidu.com/search/广州市海珠区新港中路397号" target="_blank">广州市海珠区新港中路397号 T.I.T创意园自编3-9号</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>
+          <span>&copy; 2023-2026 烽享财税 FengXiangTax. All Rights Reserved.</span>
+        </div>
+        <div>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2024339069号</a>
+          &nbsp;|&nbsp;
+          <img src="images/gonganlogo.png" alt="公安备案" style="height:14px;vertical-align:middle;margin-right:4px;"><a href="https://beian.mps.gov.cn/" target="_blank" rel="noopener">粤公网安备44010602011937号</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <!-- 正文已由 build-static.js 固化为静态 HTML -->
+  
+</body>
+</html>
