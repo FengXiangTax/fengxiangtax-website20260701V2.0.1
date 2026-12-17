@@ -1,2 +1,4 @@
 
 .workbuddy/
+tools/submit-log.txt
+tools/submit-state.json
