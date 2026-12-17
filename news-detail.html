@@ -99,7 +99,7 @@
     // 旧文章详情页兼容跳转到静态页
     (function(){
       var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
-      if (id >= 1 && id <= 11) { window.location.replace("news-" + id + ".html"); }
+      if (id >= 1 && id <= 12) { window.location.replace("news-" + id + ".html"); }
     })();
   </script>
 </head>
@@ -265,6 +265,32 @@
   <script>
     (function() {
       var articles = [
+        {
+          id: 13, title: "年终奖单独计税还可用到 2027 年底：临界点一张表，避开「多发 1 元、到手少 2000 元」",
+          category: "policy", date: "2026-12-17", views: "0",
+          body: [
+            '<p class="lead">年终奖单独计税政策已明确延续到 2027 年 12 月 31 日（财政部 税务总局公告 2023 年第 30 号）。发钱前对照临界点调一下金额，比发完再谈补税划算得多。</p>',
+            '<h2>一、先把两个关键事实说清楚</h2>',
+            '<ul><li><strong>单独计税还能用，且每年只能用一次：</strong>按 2023 年第 30 号公告，全年一次性奖金属单独计税的，以「奖金÷12 个月」对照月度税率表（3%-45%）计算，不并入当年综合所得；每个纳税年度每个纳税人只能选一次。</li><li><strong>并入计税同样合法：</strong>奖金并入工资薪金按综合所得计税。低薪人群（扣除后应纳税所得额小、边际税率低）往往并入更划算，高薪人群单独计税通常更划算——两条路都要算一遍。</li></ul>',
+            '<h2>二、单独计税的 6 个临界点，卡线发钱会「倒挂」</h2>',
+            '<p>单独计税的「奖金÷12」对照月度税率表，3000/12000/25000/35000/55000/80000 元是 7 档税率的分界。换算成年奖口径，就有 3.6 万、14.4 万、30 万、42 万、66 万、96 万 6 个跳档点。卡过线 1 元，整笔奖金全部适用高一档税率，到手反而少：</p>',
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr style="background:#FFF8E1;"><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">年奖区间</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">税率</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">多发 1 元的实际影响（示例）</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">3.6 万 → 3.61 万</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">3% → 10%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">36000 元到手 34920；36001 元到手 32610.9，倒亏 2309.1</td></tr><tr style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">14.4 万 → 14.41 万</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">10% → 20%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">144000 到手 129810；144001 到手 129834.9，倒亏 2275.1</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">30 万 → 30.01 万</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">20% → 25%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">倒亏约 8990</td></tr><tr style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">42 万 → 42.01 万</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">25% → 30%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">倒亏约 15390</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">66 万 → 66.01 万</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">30% → 35%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">倒亏约 26190</td></tr><tr style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">96 万 → 96.01 万</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">35% → 45%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">倒亏约 88390</td></tr></tbody></table></div>',
+            '<p>实操就两条：<strong>卡在 1 元内停发</strong>（3.6 万/14.4 万/30 万/42 万/66 万/96 万封顶），或<strong>一次性跳到安全区</strong>。把多出来的部分放到下一年或改用其他名目发放，都是合规做法。</p>',
+            '<h2>三、到底选单独还是并入？看工资水平</h2>',
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr style="background:#FFF8E1;"><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">情形</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">更划算的计税方式</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">原因</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">年度扣除后应纳税所得额 ≤ 0（收入低）</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">并入计税</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">奖金被扣除项「吸掉」，几乎不产生个税</td></tr><tr style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">中薪（应纳税所得额 3.6 万-30 万）</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">单独计税为主，两边算一遍</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">单独计税适用 3%-20% 低档，比并入后的边际税率低</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">高薪（应纳税所得额 30 万以上）</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">单独计税</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">并入会推到 25%-45% 边际税率，单独计税封顶 45% 但大部分奖金落在低档</td></tr></tbody></table></div>',
+            '<p>注意：单独计税按年只能用一次，发两次奖时第二次只能并入。汇算清缴时还能反悔改选并入或单独，多退少补。</p>',
+            '<h2>四、给 HR 和老板的 3 条提醒</h2>',
+            '<ul><li><strong>发钱前先跑数：</strong>把「单独计税、并入计税、卡在临界点、跳到安全区」四个口径算一遍，差异动辄几千到几万元，别拍脑袋定。</li><li><strong>「全年一次性」口径要站得住：</strong>国税发〔2005〕9 号文对全年一次性奖金有定义（年终加薪、年薪制/绩效工资兑现的奖金），季度奖、半年奖、加班奖等名目奖金一律并入当月工资计税，不要拿「年终奖」名目包装季度提成。</li><li><strong>政策 2027 年底到期：</strong>2028 年起能否延续看届时公告，涉及高管薪酬包设计的，建议现在就把奖金节奏、拆分方式定成可复核的合规口径。</li></ul>',
+            '<h2>五、烽享财税的建议</h2>',
+            '<p>烽享财税服务珠三角企业财税合规，每年 11-12 月为 200+ 家企业做过年终奖发放前的税负测算：单独/并入两方案对比、临界点调档、发放节奏建议，一次测算省下的税通常远超服务费。</p>',
+            '<div class="article-cta"><h3>想测算年终奖的最优发放方案？</h3><p>烽享财税专业团队为您一对一诊断，提供可落地的合规方案。</p><a href="contact.html" class="btn-primary">免费咨询</a></div>'
+          ],
+          faq: [
+            { q: "年终奖单独计税政策还能用到什么时候？", a: "按财政部 税务总局公告 2023 年第 30 号，全年一次性奖金单独计税政策执行至 2027 年 12 月 31 日。政策到期后是否延续，以届时财政部、税务总局公告为准。" },
+            { q: "年终奖 36001 元和 36000 元，为什么到手反而少了 2309 元？", a: "单独计税按「奖金÷12」套月度税率表。36000 元÷12=3000，适用 3%，个税 1080；36001 元÷12=3000.08，跳入 10% 档，个税 3390.1。整笔奖金税率跳档，多发 1 元倒亏 2309.1 元。卡线 3.6 万或跳到安全区间即可避免。" },
+            { q: "一个人一年发两次年终奖，都能选单独计税吗？", a: "不能。按 2023 年第 30 号公告，单独计税办法每个纳税年度对每个纳税人只允许采用一次，第二笔奖金只能并入当年综合所得计税。" }
+          ]
+        },
         {
           id: 1, title: "金税四期全面推开，企业该如何做好税务合规准备？",
           category: "policy", date: "2026-06-28", views: "2.6k",
