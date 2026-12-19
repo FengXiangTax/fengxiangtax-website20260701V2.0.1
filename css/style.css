@@ -330,7 +330,8 @@ ul, ol { list-style: none; }
 }
 
 .hero-text h1 {
-  font-size: 48px;
+  font-size: clamp(21px, 3.3vw, 36px);
+  white-space: nowrap;
   font-weight: 800;
   line-height: 1.2;
   margin-bottom: 20px;
@@ -864,10 +865,6 @@ ul, ol { list-style: none; }
     text-align: center;
   }
   
-  .hero-text h1 {
-    font-size: 36px;
-  }
-  
   .hero-buttons {
     justify-content: center;
   }
@@ -915,10 +912,6 @@ ul, ol { list-style: none; }
   .hero {
     padding-top: calc(var(--header-height) + 40px);
     padding-bottom: 40px;
-  }
-  
-  .hero-text h1 {
-    font-size: 28px;
   }
   
   .hero-text p {
