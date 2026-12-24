@@ -99,7 +99,7 @@
     // 旧文章详情页兼容跳转到静态页
     (function(){
       var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
-      if (id >= 1 && id <= 12) { window.location.replace("news-" + id + ".html"); }
+      if (id >= 1 && id <= 14) { window.location.replace("news-" + id + ".html"); }
     })();
   </script>
 </head>
@@ -265,6 +265,30 @@
   <script>
     (function() {
       var articles = [
+        {
+          id: 14, title: "增值税留抵退税常态化：哪些企业真能拿到钱，哪些钱其实拿不到？",
+          category: "policy", date: "2026-12-24", views: "0",
+          body: [
+            '<p class="lead">按财政部 税务总局公告 2025 年第 7 号，自 2025 年 9 月起制造业等 4 行业按月全额退留抵、其他行业按条件部分退。但留抵≠必退，先对条件再谈钱。</p>',
+            '<h2>一、先搞清楚：留抵退税到底是什么</h2>',
+            '<ul><li><strong>进项大于销项的部分：</strong>增值税当期应纳税额＝销项－进项，进项集中（采购设备、囤原材料、筹建期投入）而销项滞后，差额就是「期末留抵税额」。此前只能结转到下期抵，新规下满足条件可要求税务机关直接退现金。</li><li><strong>这是常态化制度：</strong>第 7 号公告同时废止了 2019 年第 39 号第八条及 2022 年 14/17/19/21 号等 4 个阶段性公告，留抵退税从「疫情应急政策」变成「长期制度」。</li></ul>',
+            '<h2>二、三类企业，三套退税口径（对照自查）</h2>',
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr style="background:#FFF8E1;"><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">企业类别</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">退税口径</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">关键条件</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">制造业、科学研究和技术服务业、软件和信息技术服务业、生态保护和环境治理业（4 行业）</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">按月全额退</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">一般纳税人＋4 条基础条件，对应行业销售额占比超 50%（前 12 个月口径，不满 12 个月满 3 个月按实际算）</td></tr><tr><td style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">房地产开发经营业</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">退新增留抵的 60%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">房地产开发经营销售额及预收款占比超 50%；与 2019-03-31 相比新增留抵连续 6 个月均&gt;0，且第 6 个月新增不低于 50 万元</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">其他行业</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">退新增留抵的 60%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">连续 6 个月期末留抵均&gt;0，且第 6 个月新增留抵≥50 万元（较 2019-03-31 期末留抵）</td></tr></tbody></table></div>',
+            '<p><strong>4 条基础条件（所有申请都要满足）：</strong>信用级别 A 或 B；申请前 36 个月未发生骗取留抵退税、骗取出口退税或虚开增值税专用发票；申请前 36 个月未因偷税被处罚两次及以上；2019 年 4 月 1 日起未享受增值税即征即退、先征后返（退）政策。</p>',
+            '<h2>三、4 种情况：钱拿不到，或拿到也有限</h2>',
+            '<ol><li><strong>一般纳税人身份硬门槛：</strong>第 7 号公告只适用于增值税一般纳税人。小规模纳税人没有增值税留抵问题（征率 3%/5% 低、基本无进项抵扣），不在退税范围。</li><li><strong>信用级别 C/D：</strong>纳税信用直接卡住申请资格，先修复信用再谈退税。</li><li><strong>金额门槛：</strong>其他行业和房地产的 50 万「新增留抵」线不高，但 6 个月「均&gt;0」的连续性条件经常卡住一批企业——中间某月留抵归零，链条重置，得从头再攒。</li><li><strong>比例限制：</strong>非 4 行业只退新增的 60%，留抵基数大的企业实际到手会打六折；制造业等 4 行业才是全额退。</li></ol>',
+            '<h2>四、两个容易踩的坑</h2>',
+            '<ul><li><strong>36 个月不得变更「二选一」：</strong>留抵退税和增值税即征即退、先征后返（退）只能二选一，且选定后 36 个月内不得变更。已经在享受即征即退（如软件企业增值税超 3% 部分即征即退）的企业，想转留抵全额退，得等 36 个月窗口，先算两边账再定。</li><li><strong>「全额缴回、重新选择」有代价：</strong>公告允许纳税人全额缴回已取得的留抵退税或即征即退款后重新选择适用政策，但缴回税款＋时间成本不低，别把它当「后悔药」随手用。</li></ul>',
+            '<h2>五、烽享财税的建议</h2>',
+            '<p>烽享财税服务珠三角企业财税合规，为 3000+ 企业做过增值税税负测算与合规方案。留抵退税值得做的 3 件事：<strong>先算账</strong>（对照 4 条基础条件＋行业口径＋50 万线，判断能不能退、能退多少）；<strong>再定策</strong>（留抵退税 vs 即征即退二选一，36 个月窗口期内择优）；<strong>留痕迹</strong>（连续 6 个月留抵台账、进项构成比例测算底稿，应对后续核查）。</p>',
+            '<div class="article-cta"><h3>不确定你的企业能不能申请留抵退税？</h3><p>烽享财税专业团队一对一诊断，提供可落地的合规方案。</p><a href="contact.html" class="btn-primary">免费咨询</a></div>'
+          ],
+          faq: [
+            { q: "留抵退税政策 2026 年还有效吗？依据什么文件？", a: "有效。财政部 税务总局公告 2025 年第 7 号自 2025 年 9 月 1 日起施行，属于增值税留抵退税常态化制度，同时废止了 2019 年第 39 号第八条及 2022 年 14/17/19/21 号等阶段性公告，政策本身没有到期日。" },
+            { q: "小规模纳税人能申请留抵退税吗？", a: "不能。第 7 号公告明确适用于增值税一般纳税人，小规模纳税人征收率低、基本无进项抵扣，不存在留抵税额，不在退税范围。" },
+            { q: "已经在享受增值税即征即退，能改选留抵退税吗？", a: "可以，但有两个限制：一是留抵退税与即征即退、先征后返（退）只能二选一；二是选择后 36 个月内不得变更。改选前建议把两种政策下的税负都算一遍再定。" }
+          ]
+        },
         {
           id: 13, title: "年终奖单独计税还可用到 2027 年底：临界点一张表，避开「多发 1 元、到手少 2000 元」",
           category: "policy", date: "2026-12-17", views: "0",
