@@ -99,7 +99,7 @@
     // 旧文章详情页兼容跳转到静态页
     (function(){
       var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
-      if (id >= 1 && id <= 14) { window.location.replace("news-" + id + ".html"); }
+      if (id >= 1 && id <= 15) { window.location.replace("news-" + id + ".html"); }
     })();
   </script>
 </head>
@@ -265,6 +265,29 @@
   <script>
     (function() {
       var articles = [
+        {
+          id: 15, title: "2026 年度个税汇算 3 月 1 日才开始？别信谣言，2 月 22 日就能预约了",
+          category: "policy", date: "2026-12-31", views: "0",
+          body: [
+            '<p class="lead">2026 年度个税汇算清缴正式办理时间是 2027 年 3 月 1 日至 6 月 30 日，2 月 22 日起可提前预约。提前把 4 项信息核对好，3 月 1 日上线不卡壳，该退的税一分不少。</p>',
+            '<h2>一、先说清楚：三个关键时间点</h2>',
+            '<ul><li><strong>2027 年 2 月 22 日起：</strong>想在 3 月 1 日-3 月 20 日这个高峰期办理汇算的，需要提前预约；3 月 21 日之后办理则无需预约，随时可办。</li><li><strong>2027 年 3 月 1 日：</strong>汇算正式开放（按税总办征科函〔2026〕52 号，办理窗口 3 月 1 日至 6 月 30 日），「1 月 6 日就要申报」是网传误读，勿信。</li><li><strong>2027 年 6 月 30 日：</strong>汇算截止。逾期不办理，补税部分会被加收滞纳金。</li></ul>',
+            '<h2>二、4 项信息提前核对，决定你能不能退到钱</h2>',
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr style="background:#FFF8E1;"><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">核对项</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">为什么重要</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">在哪查</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">全年综合所得收入</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">工资、劳务、稿酬、特许使用费四类收入要汇总，漏报会多退税但留风险</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">个税 App「收入纳税明细」</td></tr><tr style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">专项附加扣除</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">子女教育、3 岁以下婴幼儿照护、赡养老人、住房贷款利息、住房租金、继续教育、大病医疗 7 项，每年 12 月确认次年信息，漏项次年汇算补报可退</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">个税 App「专项附加扣除填报」</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">年终奖计税方式</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">单独计税 vs 并入综合所得，每个年度只能选一次；中低薪人群并入更划算，高薪人群单独计税更优</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">个税 App 汇算页面切换选项</td></tr><tr style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">商业健康保险税优编码</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">税优健康险保单有专属标识代码，填报后每月可扣 100 元应纳税所得额，很多人忘了这项</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">保单「税优识别码」</td></tr></tbody></table></div>',
+            '<h2>三、退补税的 3 种典型情形（对照看）</h2>',
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr style="background:#FFF8E1;"><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">情形</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">汇算结果</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">操作要点</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">年中换过工作、专项附加扣除填报不完整、或享受了年终奖单独计税</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">通常可退税</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">3 月 1 日上线先抢退税通道，别拖到 6 月底</td></tr><tr style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">多份兼职劳务报酬累计金额大、或年终奖并入后跳档</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">通常需补税</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">补税金额 ≤ 400 元可豁免；超过的需在 6 月 30 日前缴清，逾期每日加收 0.05% 滞纳金</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">全年应纳税所得额为负或接近零</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">无需办理</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">预缴税额 ≥ 应缴，多缴部分自动退还，App 里能看到退税到账</td></tr></tbody></table></div>',
+            '<h2>四、两个容易踩的坑</h2>',
+            '<ul><li><strong>预约≠自动办理：</strong>2 月 22 日开启的是「预约入口」，预约成功后仍需在对应时段内登录 App 完成填报；只预约不操作，等于白排。</li><li><strong>多申报单位别重复享受扣除：</strong>在多家单位取得工资薪金、又在多家享受了住房租金/利息扣除的，只能选一处，多扣的部分汇算时要吐出来。</li></ul>',
+            '<h2>五、烽享财税的建议</h2>',
+            '<p>烽享财税服务珠三角企业财税合规，每年 12-1 月为 200+ 家企业做过 2026 年度汇算前的数据预检：收入完整性比对、扣除项查漏、年终奖两方案税负对比。建议 1 月底前完成核对，3 月 1 日上线当天直接走「退税」通道，避开排队高峰。</p>',
+            '<div class="article-cta"><h3>不确定你的 2026 年度汇算能退多少？</h3><p>烽享财税专业团队一对一诊断，提供可落地的合规方案。</p><a href="contact.html" class="btn-primary">免费咨询</a></div>'
+          ],
+          faq: [
+            { q: "2026 年度个税汇算清缴什么时候开始？", a: "按税总办征科函〔2026〕52 号，2026 年度综合所得汇算办理期为 2027 年 3 月 1 日至 6 月 30 日。想在 3 月 1 日-20 日办理的，需自 2 月 22 日起提前预约；3 月 21 日后无需预约，随时办理。" },
+            { q: "2026 年年终奖单独计税还能用吗？", a: "可以。按财政部 税务总局公告 2023 年第 30 号，全年一次性奖金单独计税政策执行至 2027 年 12 月 31 日。2026 年发放的年终奖可在 2027 年 3-6 月汇算时选择单独计税或并入综合所得，两种方式择优，但每个纳税年度每人只能选一次。" },
+            { q: "汇算时补税金额不大，可以不缴吗？", a: "可以。按《个人所得税综合所得汇算清缴管理办法》，汇算后需补税但年度综合所得收入不超过 12 万元、或补税金额不超过 400 元的，可免于办理汇算（不缴不滞纳金）。超过此标准需按期缴清，逾期每日加收 0.05% 滞纳金。" }
+          ]
+        },
         {
           id: 14, title: "增值税留抵退税常态化：哪些企业真能拿到钱，哪些钱其实拿不到？",
           category: "policy", date: "2026-12-24", views: "0",
