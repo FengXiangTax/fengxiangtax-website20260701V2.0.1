@@ -99,7 +99,7 @@
     // 旧文章详情页兼容跳转到静态页
     (function(){
       var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
-      if (id >= 1 && id <= 16) { window.location.replace("news-" + id + ".html"); }
+      if (id >= 1 && id <= 17) { window.location.replace("news-" + id + ".html"); }
     })();
   </script>
 </head>
@@ -265,6 +265,29 @@
   <script>
     (function() {
       var articles = [
+        {
+          id: 17, title: "把股权装进境外信托，税就免了？20% 税负照算，2026 年 12 月已有人被点名催报",
+          category: "policy", date: "2027-01-02", views: "0",
+          body: [
+            '<p class="lead">按财政部 税务总局公告 2026 年第 21 号，居民个人把财产装进离岸信托，装入环节就按 20% 缴个税；存续收益不分有没有拿到手，每年都按 20% 申报。12 月 23 日北京已点名 5 人催办。</p>',
+            '<h2>一、先说清楚：4 个关键事实</h2>',
+            '<ul><li><strong>税制依据：</strong>财政部 税务总局 2026 年 7 月 24 日发布 21 号公告，同日财政部税政司答记者问明确：装入、存续收益环节均按「财产转让所得」或「利息、股息、红利所得」适用 <strong>20% 税率</strong>，是征管口径细化，不是创设新税种。</li><li><strong>穿透征税：</strong>居民个人离岸信托及其持有、控制的境外实体存续期间产生的收益，<strong>无论是否实际分配</strong>，都以居民个人为纳税人按年申报；已缴过的收益实际分配时不再重复缴。</li><li><strong>费用不能抵税：</strong>受托人报酬、信托管理费、法律服务费、投资顾问费等运营支出，一律不得抵减应纳税所得额；「财产转让所得」与「利息、股息、红利所得」也不得相互抵减，转让损失不得跨年结转。</li><li><strong>已经在执法了：</strong>2026 年 12 月 23 日，北京朝阳呼家楼税务所公告送达《税务事项通知书》，点名 5 人（含 SOHO 联合创始人潘张欣）申报离岸信托相关收入个税，公告期 30 天、期满视为送达——直接、邮寄、委托、留置送达都联系不上才用公告。</li></ul>',
+            '<h2>二、5 个环节，各缴各的（对照自查）</h2>',
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr style="background:#FFF8E1;"><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">环节</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">怎么计税</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">申报期限</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">① 装入（把股权、房产、现金装进离岸信托）</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">装入时市场价值－原值－合理费用，按「财产转让所得」20%；缴税后财产原值调整为装入时市场价值</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">装入次年 3 月 1 日-6 月 30 日</td></tr><tr><td style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">② 存续收益（股息分红、资产转让等）</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">信托及控制的境外实体收益，无论是否分配，按年以居民个人为纳税人申报 20%</td><td style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">每年 3 月 1 日-6 月 30 日</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">③ 终止清算</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">信托财产清算收益（市场价值－原值－合理费用）按「利息、股息、红利所得」20%</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">清算完成次月 15 日内；终止 60 日内未清完，第 60 日视为清完</td></tr><tr><td style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">④ 居民转非居民</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">转为非居民当日信托财产市场价值－原值，按 20%；以前年度未缴的一并申报</td><td style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">转非居民之日次月 15 日内</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">⑤ 死亡承继</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">受托人或指定的境内机构办理申报</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">死亡之日次月 15 日内</td></tr></tbody></table></div>',
+            '<h2>三、3 个容易被忽略的口径</h2>',
+            '<ul><li><strong>境外实体穿透：</strong>信托持有、控制、管理的境外公司赚的钱，直接穿透到设立人头上按年缴税——「钱留在境外没回来」不构成免税理由。</li><li><strong>反代持：</strong>通过其他个人或组织转移财产、由本人实际出资负担控制的，视为本人装入，代持不改变纳税义务人；居民与非居民装入同一信托的，全部视为居民个人装入。</li><li><strong>境外已缴可抵免：</strong>境外已缴纳的相关个人所得税可按《个人所得税法》抵免；缴税确有困难的，可向税务机关备案，5 年内分期均匀缴纳。</li></ul>',
+            '<h2>四、存量补报：90 天窗口（12 月 22 日起）</h2>',
+            '<p>21 号公告第十七条给了存量安排一个<strong>补报通道</strong>：2023 年 1 月 1 日至 2025 年 12 月 31 日期间居民个人装入离岸信托、以及 2026 年 1 月 1 日前存续收益的应缴未缴个税，自公告实施日（2026 年 12 月 22 日）起 <strong>90 日内申报缴纳、不加收滞纳金</strong>；逾期按征管法处理，属于偷逃税的追缴税款、滞纳金并处罚款。金额较大的，税务机关可依法延长追缴年限。12 月 23 日北京那 5 人公告，正是这个通道的执行动作。</p>',
+            '<h2>五、烽享财税的建议</h2>',
+            '<p>烽享财税服务珠三角企业财税合规，为 3000+ 企业做过税务合规方案。涉及境外信托、离岸架构的高管股东，3 件事先做：<strong>拉清单</strong>（装入资产、存续收益、境外持股逐项列明，确认 2023 年起应缴未缴金额）；<strong>算账</strong>（90 天窗口内补报与逾期追缴的税负差、滞纳金口径）；<strong>留痕</strong>（申报底稿、境外完税凭证抵免计算，应对后续「合理商业目的」核查）。涉及股权装入市场价值评估的，先做价值合理性准备，别等税务机关转价格认证机构。</p>',
+            '<div class="article-cta"><h3>不确定你的离岸架构该补报多少？</h3><p>烽享财税专业团队一对一诊断，提供可落地的合规方案。</p><a href="contact.html" class="btn-primary">免费咨询</a></div>'
+          ],
+          faq: [
+            { q: "离岸信托个人所得税是什么政策？依据什么文件？", a: "按财政部 税务总局公告 2026 年第 21 号（2026 年 7 月 24 日发布、12 月 22 日实施），个人将财产装入离岸信托及通过离岸信托取得收益，属于个人所得税法第二条规定的所得，居民个人按「财产转让所得」「利息、股息、红利所得」适用 20% 税率申报缴纳。" },
+            { q: "2026 年 12 月被点名催报的是什么事？", a: "2026 年 12 月 23 日，国家税务总局北京市朝阳区税务局呼家楼税务所对 5 人（含 SOHO 中国联合创始人潘张欣）公告送达《税务事项通知书》，督促其就离岸信托相关收入申报缴纳个税，公告期 30 天、期满视为送达。此前直接、邮寄、委托、留置送达均无法联系到本人。" },
+            { q: "存量离岸信托安排还有补救期吗？", a: "有。按 21 号公告第十七条，2023 年 1 月 1 日至 2025 年 12 月 31 日居民个人装入财产、以及 2026 年 1 月 1 日前存续收益的应缴未缴个税，自 2026 年 12 月 22 日公告实施起 90 日内申报缴纳、不加收滞纳金；逾期按税收征管法处理，偷逃税的追缴税款、滞纳金并处罚款。" }
+          ]
+        },
         {
           id: 16, title: "增值税申报表 2027 年 1 月 1 日换新，1 月征期填报要改的 5 个地方",
           category: "policy", date: "2027-01-02", views: "0",
