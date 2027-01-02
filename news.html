@@ -506,7 +506,7 @@
             <h3><a href="news-16.html">增值税申报表 2027 年 1 月 1 日换新，1 月征期填报要改的 5 个地方</a></h3>
             <p>按国家税务总局 2026 年第 24 号公告，1 月 1 日起全国统一启用新版增值税及附加税费申报表。业务信息表、智能预填、未开票收入单列、六类业务分栏、进项栏次 5 处变化，1 月征期申报前 3 件事先做。</p>
             <div class="news-card-footer">
-              <span class="views-live" data-id="16" data-date="2027-01-02">0</span>
+              <span class="views-live" data-id="16" data-date="2027-01-02">阅读 0</span>
               <a href="news-16.html" class="news-read">阅读全文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
           </div>
@@ -526,7 +526,7 @@
             <h3><a href="news-15.html">2026 年度个税汇算 3 月 1 日才开始？别信谣言，2 月 22 日就能预约了</a></h3>
             <p>按税总办征科函〔2026〕52 号，2026 年度汇算 3 月 1 日-6 月 30 日办理，2 月 22 日起可提前预约。提前核对收入、扣除、年终奖计税方式 4 项信息，3 月 1 日上线不卡壳，该退的税一分不少。</p>
             <div class="news-card-footer">
-              <span class="views-live" data-id="15" data-date="2026-12-31">0</span>
+              <span class="views-live" data-id="15" data-date="2026-12-31">阅读 0</span>
               <a href="news-15.html" class="news-read">阅读全文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
           </div>
@@ -546,7 +546,7 @@
             <h3><a href="news-14.html">增值税留抵退税常态化：哪些企业真能拿到钱，哪些钱其实拿不到？</a></h3>
             <p>第 7 号公告把留抵退税常态化：制造业等 4 行业按月全额退，其他行业按 50 万线退新增的 60%。一般纳税人身份、信用级别、36 个月「二选一」三条门槛，先自查再谈钱。</p>
             <div class="news-card-footer">
-              <span class="views-live" data-id="14" data-date="2026-12-24">0</span>
+              <span class="views-live" data-id="14" data-date="2026-12-24">阅读 0</span>
               <a href="news-14.html" class="news-read">阅读全文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
           </div>
@@ -566,7 +566,7 @@
             <h3><a href="news-13.html">年终奖单独计税还可用到 2027 年底：临界点一张表，避开「多发 1 元、到手少 2000 元」</a></h3>
             <p>年终奖单独计税已明确延续到 2027 年底。6 个税率临界点一张表，卡线发钱「倒亏」几百到 8 万都有，发前算一遍再定。</p>
             <div class="news-card-footer">
-              <span class="views-live" data-id="13" data-date="2026-12-17">0</span>
+              <span class="views-live" data-id="13" data-date="2026-12-17">阅读 0</span>
               <a href="news-13.html" class="news-read">阅读全文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
           </div>
@@ -586,7 +586,7 @@
             <h3><a href="news-11.html">对公账户的钱怎么合规转到个人卡？5 条正路 + 3 条红线</a></h3>
             <p>公转私合规路径就 5 条：工资、年终奖、分红、报销、劳务采购款。附税负对比表和 3 条不能碰的红线清单。</p>
             <div class="news-card-footer">
-              <span class="views-live" data-id="11" data-date="2026-12-11">427</span>
+              <span class="views-live" data-id="11" data-date="2026-12-11">阅读 427</span>
               <a href="news-11.html" class="news-read">阅读全文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
           </div>
@@ -736,10 +736,21 @@
       var el = els[i];
       var v = liveViews(parseInt(el.getAttribute('data-id'), 10), el.getAttribute('data-date'));
       if (v === null) continue;
+      // 优先替换含「阅读」前缀的文本节点；找不到则改第一个文本节点（兼容纯数字初始文本）
+      var found = false;
       var nodes = el.childNodes;
       for (var j = 0; j < nodes.length; j++) {
         if (nodes[j].nodeType === 3 && /阅读/.test(nodes[j].nodeValue)) {
           nodes[j].nodeValue = '阅读 ' + fmt(v);
+          found = true;
+        }
+      }
+      if (!found) {
+        for (var j = 0; j < nodes.length; j++) {
+          if (nodes[j].nodeType === 3) {
+            nodes[j].nodeValue = '阅读 ' + fmt(v);
+            break;
+          }
         }
       }
     }

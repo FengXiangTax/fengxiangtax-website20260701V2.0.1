@@ -750,10 +750,21 @@
       var el = els[i];
       var v = liveViews(parseInt(el.getAttribute('data-id'), 10), el.getAttribute('data-date'));
       if (v === null) continue;
+      // 优先替换含「阅读」前缀的文本节点；找不到则改第一个文本节点（兼容纯数字初始文本）
+      var found = false;
       var nodes = el.childNodes;
       for (var j = 0; j < nodes.length; j++) {
         if (nodes[j].nodeType === 3 && /阅读/.test(nodes[j].nodeValue)) {
           nodes[j].nodeValue = '阅读 ' + fmt(v);
+          found = true;
+        }
+      }
+      if (!found) {
+        for (var j = 0; j < nodes.length; j++) {
+          if (nodes[j].nodeType === 3) {
+            nodes[j].nodeValue = '阅读 ' + fmt(v);
+            break;
+          }
         }
       }
     }
