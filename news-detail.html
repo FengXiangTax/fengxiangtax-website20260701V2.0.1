@@ -99,7 +99,7 @@
     // 旧文章详情页兼容跳转到静态页
     (function(){
       var id = parseInt(new URLSearchParams(window.location.search).get("id"), 10);
-      if (id >= 1 && id <= 15) { window.location.replace("news-" + id + ".html"); }
+      if (id >= 1 && id <= 16) { window.location.replace("news-" + id + ".html"); }
     })();
   </script>
 </head>
@@ -265,6 +265,29 @@
   <script>
     (function() {
       var articles = [
+        {
+          id: 16, title: "增值税申报表 2027 年 1 月 1 日换新，1 月征期填报要改的 5 个地方",
+          category: "policy", date: "2027-01-02", views: "0",
+          body: [
+            '<p class="lead">按国家税务总局 2026 年第 24 号公告，2027 年 1 月 1 日起全国统一启用新版增值税及附加税费申报表，1 月所属期就要按新表申报。先做 3 件事，首个申报期不慌。</p>',
+            '<h2>一、先说清 3 个基本事实</h2>',
+            '<ul><li><strong>适用范围：</strong>境内除自然人外的全部增值税纳税人，一般和小规模共用一套表（附列资料三仍按纳税人类型区分）。广东自 2026 年 10 月起已部分试点，不少珠三角企业已经跑过一遍。</li><li><strong>新旧衔接看「所属期」不看申报日：</strong>税款所属期在 2027 年 1 月 1 日之后的申报用新表；2027 年 2 月逾期补报 2026 年所属期、2027 年 1 月 25 日注销提前申报 1 月所属期，仍按「所属期」判断。</li><li><strong>结构没变、逻辑变了：</strong>主表 + 附列资料 + 减免税明细表整体保留，但栏次有增删、表单重新整合，不能按老习惯直接抄表填。</li></ul>',
+            '<h2>二、新表 5 处硬变化（对照自查）</h2>',
+            '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr style="background:#FFF8E1;"><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">变化点</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">具体内容</th><th style="padding:10px 12px;text-align:left;border:1px solid #E8E8E8;">对申报的影响</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">新设《业务信息表》</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">采集登记信息、优惠政策、特殊业务类型等标签，系统据此动态生成申报界面</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">首次申报要先确认标签；标签选错，后续预填和校验全跟着偏</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">智能预填 4 项服务</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">智能定制、智能预填、智能提醒、智能算税：发票开具、税款缴纳数据自动归集预填，系统做表内表间、票表和历史数据校验</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">填报量大幅下降，但「核对确认」取代「手工填」成为主要动作，核对要点变了</td></tr><tr><td style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">未开票收入单列</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">附列资料（一）增设《未开具发票销售情况明细》，核算正数、负数未开票销售额，并绑定税款所属期</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">长期靠不开票收入的，收入完整性会被系统直接比对；负数（红字）未开票也要如实填</td></tr><tr><td style="background:#FAFAFA;"><td style="padding:10px 12px;border:1px solid #E8E8E8;">六类业务分栏填报</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">一般计税、简易计税、免抵退税、免退税、免税、分支机构预缴六项分别填报，税率及征收率可增行；设小规模未达起征点税额计算栏次展示算税过程</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">有即征即退、分支机构预缴、多档征收率的企业，填报颗粒度变细，底稿要跟得上</td></tr><tr><td style="padding:10px 12px;border:1px solid #E8E8E8;">进项栏次调整</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">附列资料（二）增设免税黄金普通发票等抵扣栏次、长期资产进项转出额栏次，单独核算即征即退进项；加计抵减整合为《本期加计抵减情况明细》</td><td style="padding:10px 12px;border:1px solid #E8E8E8;">享受加计抵减（15%/10%）的企业要重新核对抵扣台账与明细衔接</td></tr></tbody></table></div>',
+            '<h2>三、首个申报期 3 件事，顺序别乱</h2>',
+            '<ol><li><strong>1 月征期申报前：余额结转。</strong>首次报新表要把上期期末余额结转进对应栏次：旧主表第 20 栏「期末留抵税额」→ 新主表第 0B03 行「上期留抵税额」；旧扣除项目期末余额 → 附列资料（一）附2；旧附列资料（四）加计抵减期末余额 → 新附列资料（二）附1 期初余额。结转错一格，本期应纳税额就差一格。</li><li><strong>核对《业务信息表》标签。</strong>确认登记信息、适用优惠政策、特殊业务标签；有免税黄金、即征即退、分支机构预缴、加计抵减等业务的企业，标签不全会导致预填缺失。</li><li><strong>核对智能预填数据，补录未开票收入。</strong>系统预填的是发票和税款数据，未开票销售额、负数未开票要人工补充；预填 ≠ 全对，核对后确认再提交。</li></ol>',
+            '<h2>四、两个容易踩的坑</h2>',
+            '<ul><li><strong>「新旧表看所属期」别记反：</strong>2027 年 1 月之后所属期一律新表，此前所属期更正、逾期申报仍用旧表。把旧表数据硬塞进新表栏次，留抵、加计抵减、即征即退衔接全乱。</li><li><strong>标签错了后面全错：</strong>业务信息表标签驱动预填和校验，标签选错，系统校验提示也跟着偏。首次申报前花 10 分钟把标签过一遍，比申报出错后找原因快得多。</li></ul>',
+            '<h2>五、烽享财税的建议</h2>',
+            '<p>烽享财税服务珠三角企业财税合规，为 3000+ 企业做过申报合规服务。1 月征期前建议做 3 件事：<strong>核对结转</strong>（留抵、加计抵减、扣除项目三类期末余额逐项对账）；<strong>过标签</strong>（业务信息表标签与实际业务逐条核对）；<strong>留底稿</strong>（未开票收入台账、进项抵扣明细、加计抵减台账，应对后续「票表比对」核查）。广东 10 月起已部分试点，没赶上试点的，这次 1 月征期是首次完整切换，别拿「去年怎么填今年怎么填」的思路硬套。</p>',
+            '<div class="article-cta"><h3>不确定你的企业首个申报期怎么填？</h3><p>烽享财税专业团队一对一诊断，提供可落地的合规方案。</p><a href="contact.html" class="btn-primary">免费咨询</a></div>'
+          ],
+          faq: [
+            { q: "新版增值税申报表什么时候开始用？", a: "按国家税务总局公告 2026 年第 24 号，自 2027 年 1 月 1 日起施行，税款所属期在 2027 年 1 月 1 日之后的增值税及附加税费申报均适用新表，即 1 月征期申报 1 月所属期时就要用。" },
+            { q: "一般纳税人和小规模纳税人用同一张表吗？", a: "基本是。除附列资料（三）外，新表不再区分一般纳税人和小规模纳税人表单，两类纳税人均使用新表申报增值税；主表精简为 20 个栏次，统一承载旧表一般纳税人主表（41 栏）和小规模纳税人主表（25 栏）的功能。" },
+            { q: "首次申报新表最容易错在哪？", a: "三类期末余额结转：旧主表第 20 栏期末留抵税额、扣除项目期末余额、加计抵减期末余额，分别结转到新表对应栏次（第 0B03 行、附列资料（一）附2、附列资料（二）附1）。另外《业务信息表》标签选错会连带预填和校验偏差，申报前先核对标签和结转。" }
+          ]
+        },
         {
           id: 15, title: "2026 年度个税汇算 3 月 1 日才开始？别信谣言，2 月 22 日就能预约了",
           category: "policy", date: "2026-12-31", views: "0",
